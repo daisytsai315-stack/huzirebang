@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-03",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "听不懂好赖话的我，听话的跑路了",
+      "category": "精品短篇",
+      "heat_display": "150万热度",
+      "work_url": "https://www.ishugui.com/book/11010590013"
+    },
+    {
+      "rank": 2,
+      "title": "我停在十七岁的门外",
+      "category": "精品短篇",
+      "heat_display": "143万热度",
+      "work_url": "https://www.ishugui.com/book/11010589964"
+    },
+    {
+      "rank": 3,
+      "title": "他失忆时说爱我，清醒后嫌我难缠",
+      "category": "精品短篇",
+      "heat_display": "127万热度",
+      "work_url": "https://www.ishugui.com/book/11010576117"
+    },
+    {
+      "rank": 4,
+      "title": "旧诺埋进枯梅雪，血莲也谢，我与故人死生不复见",
+      "category": "精品短篇",
+      "heat_display": "126万热度",
+      "work_url": "https://www.ishugui.com/book/11010586144"
+    },
+    {
+      "rank": 5,
+      "title": "十里红妆送长姐，一纸和离断余生",
+      "category": "精品短篇",
+      "heat_display": "126万热度",
+      "work_url": "https://www.ishugui.com/book/11010588496"
+    },
+    {
+      "rank": 6,
+      "title": "我守着五座空坟，他们在别处阖家团圆",
+      "category": "精品短篇",
+      "heat_display": "118万热度",
+      "work_url": "https://www.ishugui.com/book/11010586457"
+    },
+    {
+      "rank": 7,
+      "title": "一念风止，一晌贪欢",
+      "category": "精品短篇",
+      "heat_display": "115万热度",
+      "work_url": "https://www.ishugui.com/book/11010471943"
+    },
+    {
+      "rank": 8,
+      "title": "他赠我三年春色，也赐我七日死期",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010577346"
+    },
+    {
+      "rank": 9,
+      "title": "哥哥，我没有背叛你们",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010554726"
+    },
+    {
+      "rank": 10,
+      "title": "朝露昙花，咫尺天涯",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010496195"
+    }
+  ]
+}
