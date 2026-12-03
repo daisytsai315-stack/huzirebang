@@ -1,0 +1,261 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-03",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "6b10cc0a000000000d03a5a6",
+    "note_title": "🐯开单榜261203",
+    "note_posted_date_basis": "note title suffix 261203 interpreted as 2026-12-03 Asia/Shanghai; unverified against platform timestamp",
+    "source_url": "https://www.xiaohongshu.com/explore/6b10cc0a000000000d03a5a6",
+    "source_url_basis": "derived from note_id; xsec_token omitted from public export",
+    "post_likes": 18,
+    "post_likes_basis": "value shown on the user profile note card at collection time (18 on refreshed profile)"
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "User profile loaded in a logged-in RunningCheeseChrome browser (huashu-chrome CDP bridge). Browser was not running at task start; launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe and the bridge recovered automatically (no reconnect clicked). Profile tab was RELOADED before extraction to defeat cache; reloaded DOM exposed two ranking notes with suffix 261203, newest-first being '🐯开单榜261203' (note_id 6b10cc0a000000000d03a5a6), which was selected as the latest published ranking. Card metadata extracted from section.note-item.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "cover downloaded with Referer (640x368 webp), upscaled 3x with ffmpeg lanczos to 1920x1104, then sliced into column crops (tags/timespace/romance-type, title, author, numbers) at 2x-3x and selected ambiguous glyphs (垂青, 甜心硬汉, 虐文, 青旗沽酒, 白追追, 惊春) at 5x for disambiguation",
+    "ocr_uncertainty_note": "Book/author names transcribed from a low-resolution embedded table; ambiguous glyphs flagged medium with per-item ocr_notes (惊春 second glyph, 垂青 first glyph, 虐文 first glyph). No glyph resolved by guessing. Semantically odd strings (假装失忆后拿到了大结果) transcribed verbatim as printed.",
+    "column_layout_note": "THIS cover is a '开单榜' (order-taking board), NOT the usual '新书榜'. It has NINE printed columns: 排名 / 发布时间 / 标签题材 / 时空 / 言情类型 / 书名 / 作者名 / 喜欢 / 评论数量. It has NO '弹评' column and NO '评论现状' column. Per the fixed 8-column schema, likes->likes, the 9th printed column '评论数量'->danping (verbatim numbers, NOT an 弹评 label), and comment_status is left empty because no such column exists on this cover. The two extra columns 时空 and 言情类型 are preserved verbatim in each item's source_columns; they are NOT merged into the fixed 8-column CSV/schema fields.",
+    "column7_note": "Unlike recent 新书榜 covers, this cover's printed 7th column is '作者名' and its 9th column is '评论数量'. The numeric values under '评论数量' are stored in the schema field 'danping' verbatim. This is NOT an 弹评 label and NOT fabricated — it is the literal value under the printed '评论数量' column."
+  },
+  "parsing": {
+    "ranking_scope": "single screenshot of one daily 开单榜 table; not the full platform ranking",
+    "columns": [
+      "rank",
+      "posted_date",
+      "tags",
+      "title",
+      "author",
+      "likes",
+      "danping",
+      "comment_status"
+    ],
+    "column_semantics_note": "likes is the numeric count printed under '喜欢'; danping holds the numeric value printed under this cover's 9th column '评论数量' (see capture_method.column7_note); comment_status is empty because this cover has no '评论现状' column (see capture_method.column_layout_note).",
+    "tags_normalization": "original '.' separators rendered as '/' in CSV for readability; tags array contains only the 标签题材 column tokens; the extra 时空 and 言情类型 columns are NOT merged into tags and are preserved per item in source_columns",
+    "parse_status": "OCR_TRANSCRIBED_UNVERIFIED_GLYPHS"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "posted_date": "11.17",
+      "tags": [
+        "大女主"
+      ],
+      "title": "我的名字",
+      "author": "有风",
+      "likes": "7467",
+      "danping": "326",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "3倍整图+按列放大核对，排名1/发布时间11.17/标签大女主/时空现代/言情类型言情/书名我的名字/作者有风/喜欢7467/评论数量326 均清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 2,
+      "posted_date": "11.23",
+      "tags": [
+        "追妻",
+        "替身"
+      ],
+      "title": "见夏",
+      "author": "跑跑",
+      "likes": "9588",
+      "danping": "819",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "标签图中印作'追妻.替身'，点号按 SOP 转 '/' 分栏；其余字段清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "追妻.替身",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 3,
+      "posted_date": "11.26",
+      "tags": [
+        "病娇"
+      ],
+      "title": "当病娇遇见重力系",
+      "author": "甜心硬汉",
+      "likes": "1.8万",
+      "danping": "332",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'当病娇遇见重力系'清楚；作者'甜心硬汉'经5倍局部放大，'硬'字石旁清晰；喜欢1.8万、评论数量332。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "病娇",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 4,
+      "posted_date": "12.01",
+      "tags": [
+        "追妻",
+        "白月光"
+      ],
+      "title": "惊春",
+      "author": "抹茶时光",
+      "likes": "1.1万",
+      "danping": "154",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名'惊春'第二字草字头下'春'字形稍糊（局部放大核对为'春'），置信度降级 medium；作者'抹茶时光'、数字清晰。",
+      "source_columns": {
+        "时空": "古代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "追妻.白月光",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 5,
+      "posted_date": "11.27",
+      "tags": [
+        "病娇",
+        "动物主角"
+      ],
+      "title": "垂青",
+      "author": "白追追",
+      "likes": "9383",
+      "danping": "456",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名首字经5倍放大为'垂'（非'乘'/'垂'异体），第二字'青'清晰，仍标 medium；作者'白追追'5倍放大确认二字均为'追'；言情类型为'双男主'。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "双男主",
+        "标签题材_原图分隔": "病娇.动物主角",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 6,
+      "posted_date": "11.22",
+      "tags": [
+        "婚姻",
+        "救赎"
+      ],
+      "title": "我和精神小妹的故事",
+      "author": "苏小土",
+      "likes": "3177",
+      "danping": "126",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名较长但列放大逐字清楚；作者'苏小土'、数字清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "婚姻.救赎",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 7,
+      "posted_date": "12.01",
+      "tags": [
+        "虐文",
+        "现实情感"
+      ],
+      "title": "两条杠后",
+      "author": "大可一",
+      "likes": "1085",
+      "danping": "56",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签首词经5倍放大判为'虐文'（与'虚文'形近，取'虐'），置信度 medium；作者'大可一'、书名'两条杠后'清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "虐文.现实情感",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 8,
+      "posted_date": "11.16",
+      "tags": [
+        "病娇"
+      ],
+      "title": "我为龙族仙尊诞下一子",
+      "author": "青旗沽酒",
+      "likes": "2.2万",
+      "danping": "144",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'我为龙族仙尊诞下一子'逐字清楚；作者'青旗沽酒'5倍放大确认第三字为'沽'（三点水+古），非'洁'；喜欢2.2万、评论数量144。",
+      "source_columns": {
+        "时空": "玄幻",
+        "言情类型": "双男主",
+        "标签题材_原图分隔": "病娇",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 9,
+      "posted_date": "11.11",
+      "tags": [
+        "追妻",
+        "校园"
+      ],
+      "title": "爱到此处停止",
+      "author": "幸运女孩",
+      "likes": "1.4万",
+      "danping": "294",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'爱到此处停止'、作者'幸运女孩'、数字均清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "追妻.校园",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 10,
+      "posted_date": "11.21",
+      "tags": [
+        "豪门霸总"
+      ],
+      "title": "假装失忆后拿到了大结果",
+      "author": "纯夜",
+      "likes": "1.5万",
+      "danping": "208",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'假装失忆后拿到了大结果'（语义略口语，按图照录）、作者'纯夜'、数字均清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "豪门霸总",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    }
+  ],
+  "analysis_boundary": "Single-cover OCR of a third-party public 开单榜 screenshot. Book/author names and counts are best-effort transcription from an embedded low-resolution table, not verified against the original platform; several glyphs flagged medium remain ambiguous. This cover literally prints a 9-column layout with 时空/言情类型 extra columns and NO '弹评' and NO '评论现状' column; the printed '评论数量' numbers are stored in the 'danping' schema field verbatim and are not an 弹评 label. Qualitative comment_status is empty because no such column is printed. Do not treat as official ranking or as read book text. No full text of any work is stored."
+}
