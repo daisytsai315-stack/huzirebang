@@ -1,0 +1,261 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-04",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "This profile page rendered section.note-item with data-note-id='' (empty) on every card and a.title/a.cover href pointing to the profile itself, not to /explore/<id>. Clicking the title link led to website-login/error 300017 (link expired). Per the anti-fabrication rule, no note_id is guessed; a stable cover-image identifier is recorded instead (cover_image_id below).",
+    "cover_image_id": "1040g3k0328bbbimf780g5qjefsrkoc003e1fqi8",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612041102/2e70e4c1cd668b975cb32f36253cb722/notes_pre_post/1040g3k0328bbbimf780g5qjefsrkoc003e1fqi8!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261204",
+    "note_posted_date_basis": "note title suffix 261204 interpreted as 2026-12-04 Asia/Shanghai; unverified against platform timestamp",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "profile page used because per-note explore URL was unavailable; xsec_token omitted from public export",
+    "post_likes": 7,
+    "post_likes_basis": "value shown on the user profile note card at collection time (7 on refreshed profile)",
+    "dedup_basis": "No existing xhs-ranking-ocr-*.json contains 261204 or the cover_image_id; market-intel/2026-12-04 did not exist before this run. Title suffix 261204 is the max among all ranking-titled notes; a same-day '🐯开单榜261204' also exists but '🐯新书榜261204' is the newest-first (top) ranking note on the refreshed profile."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "User profile loaded in a logged-in RunningCheeseChrome browser (huashu-chrome bridge). Browser was NOT running at task start and the bridge reported NO_EXTENSION; launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe but its Chrome-123 profile had no huashu-chrome extension, so NO_EXTENSION persisted. Root cause found in ~/.huashu-chrome/bridge.log: historically the connecting extension reported Chrome 157.x, i.e. a different browser build. Resolved by relaunching RunningCheeseChrome with --load-extension pointing at the huashu-chrome MV3 extension source (C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension); the bridge then reported extension connected and tabs(list) succeeded. No 'reconnect' button was clicked, per SOP. Profile tab was RELOADED before extraction to defeat cache. Login state valid (full note list readable). Two ranking notes with suffix 261204 present; newest-first top note '🐯新书榜261204' selected as the latest published ranking.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "cover downloaded with Referer (640x374 webp), upscaled 3x with ffmpeg lanczos to 1920x1122, then sliced into left/right halves and per-row/per-field crops at 2x-12x for disambiguation (author 滴滴嘟嘟 at 5x, 猫儿这个萌 at 5x, 盏中酒 at 6x, 琢路 at 6x, 仙女棒 at 6x, book titles at 4x-6x).",
+    "ocr_uncertainty_note": "Book/author names transcribed from a low-resolution embedded table; ambiguous glyphs flagged medium with per-item ocr_notes (row3 book 4th glyph 过截, row5 tag separator dot, row6 book 4th glyph 燎/撩). No glyph resolved by guessing. Semantically odd strings (桃色过截, 琢路, 言情?, 腰斩金刚) transcribed verbatim as printed.",
+    "column_layout_note": "THIS cover is a '新书榜' (new-book board) with NINE printed columns: 排名 / 发布时间 / 标签题材 / 时空 / 类型 / 书名 / 作者名 / 喜欢 / 评论数量. It has NO '弹评' column and NO '评论现状' column. Per the fixed 8-column schema, likes->likes, the 9th printed column '评论数量'->danping (verbatim numbers, NOT an 弹评 label), and comment_status is left empty because no such column exists on this cover. The two extra columns 时空 and 类型 are preserved verbatim in each item's source_columns; they are NOT merged into the fixed 8-column CSV/schema fields.",
+    "column7_note": "This cover's printed 9th column is '评论数量' (not '弹评'). The numeric values under it are stored in the schema field 'danping' verbatim. This is NOT an 弹评 label and NOT fabricated — it is the literal value under the printed '评论数量' column. Note the 5th printed column is headed '类型' (not '言情类型' as on the 12-03 cover)."
+  },
+  "parsing": {
+    "ranking_scope": "single screenshot of one daily 新书榜 table; not the full platform ranking",
+    "columns": [
+      "rank",
+      "posted_date",
+      "tags",
+      "title",
+      "author",
+      "likes",
+      "danping",
+      "comment_status"
+    ],
+    "column_semantics_note": "likes is the numeric count printed under '喜欢'; danping holds the numeric value printed under this cover's 9th column '评论数量' (see capture_method.column7_note); comment_status is empty because this cover has no '评论现状' column (see capture_method.column_layout_note).",
+    "tags_normalization": "original '.' separators rendered as '/' in CSV for readability; tags array contains only the 标签题材 column tokens; the extra 时空 and 类型 columns are NOT merged into tags and are preserved per item in source_columns",
+    "parse_status": "OCR_TRANSCRIBED_UNVERIFIED_GLYPHS"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "posted_date": "12.01",
+      "tags": [
+        "白月光"
+      ],
+      "title": "惊春",
+      "author": "抹茶时光",
+      "likes": "1.3万",
+      "danping": "184",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "3倍整图+局部放大核对：书名'惊春'第二字放大确认为'春'（非'眷'），作者'抹茶时光'、时空古代/类型言情、喜欢1.3万、评论数量184 均清晰。",
+      "source_columns": {
+        "时空": "古代",
+        "类型": "言情",
+        "标签题材_原图分隔": "白月光",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 2,
+      "posted_date": "12.01",
+      "tags": [
+        "病娇"
+      ],
+      "title": "网恋对象开我户口错开成我姐后",
+      "author": "耳鱼",
+      "likes": "2084",
+      "danping": "79",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'网恋对象开我户口错开成我姐后'整图逐字清晰（'户口'、'错'确认），作者'耳鱼'、喜欢2084、评论数量79。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "病娇",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 3,
+      "posted_date": "12.01",
+      "tags": [
+        "豪门霸总"
+      ],
+      "title": "桃色过截",
+      "author": "姜小生",
+      "likes": "1264",
+      "danping": "46",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名4字局部放大读作'桃色过截'，第4字'截'字形稍糊且语义反常（疑为'过载'），按所见照录为'过截'、置信度 medium；作者'姜小生'、喜欢1264、评论数量46。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "豪门霸总",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 4,
+      "posted_date": "12.01",
+      "tags": [
+        "大女主"
+      ],
+      "title": "见秋",
+      "author": "滴滴嘟嘟",
+      "likes": "2093",
+      "danping": "164",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'见秋'清晰；作者4字5倍放大确认为'滴滴嘟嘟'（前两字三点水+啇、后两字口旁+都）；喜欢2093、评论数量164。",
+      "source_columns": {
+        "时空": "古代",
+        "类型": "言情",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 5,
+      "posted_date": "11.30",
+      "tags": [
+        "复仇",
+        "悬疑"
+      ],
+      "title": "腰斩金刚",
+      "author": "猫儿这个萌",
+      "likes": "978",
+      "danping": "52",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签题材原图印作'复仇.悬疑'，中间点号无法区分英文句点'.'与中文间隔号'·'，按 ascii 点照录、置信度 medium；类型'惊悚'5倍放大确认；书名'腰斩金刚'第4字为'刚'（非'钢'）；作者'猫儿这个萌'；喜欢978、评论数量52。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "惊悚",
+        "标签题材_原图分隔": "复仇.悬疑",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 6,
+      "posted_date": "12.01",
+      "tags": [
+        "大女主"
+      ],
+      "title": "春山如燎草如烟",
+      "author": "盏中酒",
+      "likes": "721",
+      "danping": "11",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名第4字为火字旁，'燎'/'撩'形近难定（12倍过放大反糊，4倍局部判为'燎'），按所见照录'春山如燎草如烟'、置信度 medium；作者'盏中酒'6倍放大确认首字为'盏'；喜欢721、评论数量11。",
+      "source_columns": {
+        "时空": "古代",
+        "类型": "言情",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 7,
+      "posted_date": "11.29",
+      "tags": [
+        "现实情感"
+      ],
+      "title": "琢路",
+      "author": "千里",
+      "likes": "1万",
+      "danping": "231",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名2字6倍放大确认为'琢路'（首字王旁+豕=琢，语义略反常按图照录）；作者'千里'、喜欢1万、评论数量231。",
+      "source_columns": {
+        "时空": "古代",
+        "类型": "言情",
+        "标签题材_原图分隔": "现实情感",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 8,
+      "posted_date": "12.01",
+      "tags": [
+        "大女主"
+      ],
+      "title": "女儿死后，全家替我原谅了凶手",
+      "author": "神经的狐狸",
+      "likes": "652",
+      "danping": "2",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'女儿死后，全家替我原谅了凶手'5倍放大逐字清晰；作者'神经的狐狸'、喜欢652、评论数量2。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "脑洞",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 9,
+      "posted_date": "11.30",
+      "tags": [
+        "奇幻"
+      ],
+      "title": "抽盲盒，抽出了相柳",
+      "author": "烟花三月",
+      "likes": "1186",
+      "danping": "38",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名'抽盲盒，抽出了相柳'6倍放大逐字清晰（'相柳'木旁+卯确认）；作者'烟花三月'、喜欢1186、评论数量38。",
+      "source_columns": {
+        "时空": "玄幻",
+        "类型": "言情",
+        "标签题材_原图分隔": "奇幻",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 10,
+      "posted_date": "11.29",
+      "tags": [
+        "大女主"
+      ],
+      "title": "嫌我俗气又拜金，我和婆婆双双跑路了",
+      "author": "仙女棒",
+      "likes": "1932",
+      "danping": "46",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "类型原图印作'言情?'（带英文问号，按图照录不改写）；书名两行显示'嫌我俗气又拜金，我和婆婆双双跑路了'4倍放大逐字清晰（'婆婆'确认）；作者'仙女棒'6倍放大确认第3字木旁+奉=棒；喜欢1932、评论数量46。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情?",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    }
+  ],
+  "analysis_boundary": "Single-cover OCR of a third-party public 新书榜 screenshot. Book/author names and counts are best-effort transcription from an embedded low-resolution table, not verified against the original platform; several glyphs flagged medium remain ambiguous. Per-note ID could not be extracted from the profile DOM (data-note-id empty, links expired), so no note_id is asserted; a stable cover-image identifier is recorded instead. This cover literally prints a 9-column layout with 时空/类型 extra columns and NO '弹评' and NO '评论现状' column; the printed '评论数量' numbers are stored in the 'danping' schema field verbatim and are not an 弹评 label. Qualitative comment_status is empty because no such column is printed. Do not treat as official ranking or as read book text. No full text of any work is stored."
+}
