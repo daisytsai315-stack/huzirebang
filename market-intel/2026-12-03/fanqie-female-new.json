@@ -1,0 +1,118 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "data_date": "2026-12-03",
+  "observed_at": "2026-12-04T10:22:50+08:00",
+  "source": {
+    "name": "番茄小说趋势分析平台",
+    "authority": "third_party_aggregator",
+    "platform_covered": "番茄小说",
+    "scope": "女频长篇新书榜；不属于番茄短故事榜",
+    "metric_note": "排名和在读数按来源公开页面记录，未与番茄官方逐项核对"
+  },
+  "sections": [
+    {
+      "category": "豪门总裁",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81",
+      "works": [
+        {
+          "rank": 1,
+          "title": "穿成强取豪夺哑巴男主的作精女友",
+          "author": "叶不鸿",
+          "readers_display": "103.5万",
+          "latest_chapter": "番外6：灵魂互换（下）",
+          "status": "连载中",
+          "source_book_id": "7678746037451770905"
+        },
+        {
+          "rank": 2,
+          "title": "娇妻十九岁，禁欲老公上瘾了",
+          "author": "我是香蕉吥呐呐",
+          "readers_display": "43.8万",
+          "latest_chapter": "第93章 看来是有被好好哄过了",
+          "status": "连载中",
+          "source_book_id": "7701551539520801816"
+        },
+        {
+          "rank": 3,
+          "title": "毕业第一年，怀了千亿大佬的崽",
+          "author": "序连",
+          "readers_display": "28.7万",
+          "latest_chapter": "第110章 给苏可的燕窝",
+          "status": "连载中",
+          "source_book_id": "7706157431046294553"
+        },
+        {
+          "rank": 4,
+          "title": "死遁被抓，白月光被男主强制备孕 新",
+          "author": "柠酒",
+          "readers_display": "21.3万",
+          "latest_chapter": "第80章 前世今生",
+          "status": "连载中",
+          "source_book_id": "7702764042242231358"
+        },
+        {
+          "rank": 5,
+          "title": "备用联系人",
+          "author": "绒绒冬眠期",
+          "readers_display": "20.5万",
+          "latest_chapter": "番外 番外完结章",
+          "status": "连载中",
+          "source_book_id": "7666468801357040665"
+        }
+      ]
+    },
+    {
+      "category": "现言脑洞",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E7%8E%B0%E8%A8%80%E8%84%91%E6%B4%9E",
+      "works": [
+        {
+          "rank": 1,
+          "title": "装纯，每晚都有人发狠想她",
+          "author": "碧优",
+          "readers_display": "45.9万",
+          "latest_chapter": "第113章 伴手礼",
+          "status": "连载中",
+          "source_book_id": "7694869945712135193"
+        },
+        {
+          "rank": 2,
+          "title": "危！她钓的顶级权贵都是疯批变态",
+          "author": "墨墨是墨爷",
+          "readers_display": "26.3万",
+          "latest_chapter": "第81章 偶遇纨绔",
+          "status": "连载中",
+          "source_book_id": "7702999175805275198"
+        },
+        {
+          "rank": 3,
+          "title": "重生五岁，在贵族学院当杀手小妹",
+          "author": "梨应早",
+          "readers_display": "21.9万",
+          "latest_chapter": "第107章 “看这辈子，我们究竟谁先杀了谁。”",
+          "status": "连载中",
+          "source_book_id": "7693127875486026814"
+        },
+        {
+          "rank": 4,
+          "title": "笑我华夏无神？我族神明诸天禁诵",
+          "author": "馒头味包子",
+          "readers_display": "20.9万",
+          "latest_chapter": "第115章 第二层",
+          "status": "连载中",
+          "source_book_id": "7694322557184379929"
+        },
+        {
+          "rank": 5,
+          "title": "被修仙界天道踹到国运求生后",
+          "author": "多多妹来了",
+          "readers_display": "16.1万",
+          "latest_chapter": "第 90章洗精伐髓要多久？",
+          "status": "连载中",
+          "source_book_id": "7676328002799553598"
+        }
+      ]
+    }
+  ]
+}
