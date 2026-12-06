@@ -1,0 +1,262 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-06",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "In this profile DOM every section.note-item had data-note-id='' and a.cover/a.title hrefs pointed back to /user/profile/... with an xsec_token rather than /explore/<id>. No per-note ID is asserted; a stable cover-image identifier is recorded instead (cover_image_id below), consistent with the 2026-12-04 run.",
+    "cover_image_id": "1040g3k8328dt5h78ng705qjefsrkoc00k21igfg",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612061034/46a7af8a591d3888b68cef570fe353f2/notes_pre_post/1040g3k8328dt5h78ng705qjefsrkoc00k21igfg!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261206",
+    "note_posted_date_basis": "note title suffix 261206 interpreted as 2026-12-06 Asia/Shanghai; unverified against platform timestamp",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "profile page used because per-note explore URL was unavailable; xsec_token omitted from public export",
+    "post_likes": 10,
+    "post_likes_basis": "value shown on the user profile note card after reload at collection time (10)",
+    "dedup_basis": "No xhs-ranking-ocr-*.json in the repository contains 261206 or the cover_image_id; market-intel/2026-12-06 did not exist before this run. Title suffix 261206 is the maximum among all ranking-titled notes on the refreshed profile (other cards: 开单榜261205, 新书榜261205_导语, 开单榜261205, ...)."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was NOT running at task start and the bridge reported NO_EXTENSION. Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge recovered automatically (no 'reconnect' clicked). Profile tab was RELOADED before extraction to defeat cache. Login state valid: full note list readable after reload. Ranking notes with suffixes 261206 down to 261202 were visible; '🐯新书榜261206' has the maximum suffix and was selected.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (640x365 webp), upscaled 3x with ffmpeg lanczos to 1920x1095, then sliced into left/right halves and per-row/per-field crops at 2x-16x (two interpolation modes used for the ambiguous glyphs in rows 3 and 4).",
+    "ocr_uncertainty_note": "Ambiguous glyphs flagged per item: row1 author 佩佩, row3 book 倒数第二字 毕/卑/毙 and author 呦呦 (low), row4 book third glyph 檀/槿/檐 (medium), row7/row9 tag separator dot and row9 author 鸢 (medium). No glyph was resolved by guessing. Semantically odd strings (当我穿回亡夫自毕时, 言情?) are transcribed verbatim.",
+    "column_layout_note": "THIS cover is a '新书榜' with NINE printed columns: 排名 / 发布时间 / 标签题材 / 时空 / 类型 / 书名 / 作者名 / 喜欢 / 评论数量. It has NO '弹评' column and NO '评论现状' column. Per the fixed 8-column schema, likes->likes, the 9th printed column '评论数量'->danping (verbatim numbers, NOT an 弹评 label), and comment_status is left empty because no such column exists on this cover. The extra columns 时空 and 类型 are preserved verbatim in each item's source_columns; they are NOT merged into the fixed CSV/schema fields.",
+    "column7_note": "This cover's printed 9th column is '评论数量' (not '弹评'), with values 108/222/44/46/245/75/35/34/10/33. They are stored in the schema field 'danping' verbatim. This is NOT an 弹评 label and NOT fabricated — it is the literal value under the printed '评论数量' column."
+  },
+  "parsing": {
+    "ranking_scope": "single screenshot of one daily 新书榜 table; not the full platform ranking",
+    "columns": [
+      "rank",
+      "posted_date",
+      "tags",
+      "title",
+      "author",
+      "likes",
+      "danping",
+      "comment_status"
+    ],
+    "column_semantics_note": "likes is the numeric count printed under '喜欢'; danping holds the numeric value printed under this cover's 9th column '评论数量'; comment_status is empty because no '评论现状' column is printed on this cover.",
+    "tags_normalization": "original '.' separators (弹幕.霸总, 大女主.家庭) rendered as '/' in CSV and split into tag tokens in the tags array; the extra 时空 and 类型 columns are NOT merged into tags and are preserved per item in source_columns",
+    "parse_status": "OCR_TRANSCRIBED_UNVERIFIED_GLYPHS"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "posted_date": "12.03",
+      "tags": [
+        "脑洞"
+      ],
+      "title": "男友失忆那天，重力系系统消失了",
+      "author": "幸运佩佩",
+      "likes": "6645",
+      "danping": "108",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名两行显示，5倍放大逐字确认『重力系系统』中『系』出现两次（重力系+系统），逗号为全角『，』照录；作者四字放大后第三、四字疑为『佩佩』，字形略糊，降级medium；喜欢6645、评论数量108清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "脑洞",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 2,
+      "posted_date": "12.03",
+      "tags": [
+        "白月光"
+      ],
+      "title": "坏男孩，您别跑",
+      "author": "纯夜",
+      "likes": "1.4万",
+      "danping": "222",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "4倍局部放大确认书名『您别跑』（非『你别跑』）、逗号为全角；作者『纯夜』、喜欢『1.4万』（万字照录）、评论数量222 均清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "白月光",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 3,
+      "posted_date": "12.03",
+      "tags": [
+        "豪门霸总"
+      ],
+      "title": "当我穿回亡夫自毕时",
+      "author": "呦呦",
+      "likes": "2715",
+      "danping": "44",
+      "comment_status": "",
+      "ocr_confidence": "low",
+      "ocr_notes": "书名倒数第二字经6倍/16倍两种插值放大，可见上部三竖、下部一横一竖，按笔画取『毕』；形近『卑』『毙』，语义反常，照录不改写，置信度low。作者二字放大后疑为『呦呦』（口旁），字形糊，同样存疑。其余字段清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "豪门霸总",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 4,
+      "posted_date": "12.02",
+      "tags": [
+        "大女主"
+      ],
+      "title": "玉瘦檀轻",
+      "author": "迟春朝",
+      "likes": "1483",
+      "danping": "46",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名第三字5倍-12倍放大后左为木旁、右半结构近『亶』，取『檀』（与『玉瘦檀轻』词形相符）；原图分辨率低，形近『槿/檐』未能完全排除，降级medium。第二字『瘦』、作者『迟春朝』、喜欢1483、评论数量46清晰。",
+      "source_columns": {
+        "时空": "古代",
+        "类型": "言情",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 5,
+      "posted_date": "12.01",
+      "tags": [
+        "白月光"
+      ],
+      "title": "惊春",
+      "author": "抹茶时光",
+      "likes": "1.8万",
+      "danping": "245",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名『惊春』、作者『抹茶时光』逐字清晰；喜欢『1.8万』按原图『万』字照录；评论数量245。",
+      "source_columns": {
+        "时空": "古代",
+        "类型": "言情",
+        "标签题材_原图分隔": "白月光",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 6,
+      "posted_date": "12.02",
+      "tags": [
+        "校园"
+      ],
+      "title": "只是土象",
+      "author": "有火吗",
+      "likes": "2049",
+      "danping": "75",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名『只是土象』、作者『有火吗』（口语化作者名，照录）、喜欢2049、评论数量75 均清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "校园",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 7,
+      "posted_date": "12.02",
+      "tags": [
+        "弹幕",
+        "霸总"
+      ],
+      "title": "豪门老公保卫战",
+      "author": "黄苏苏",
+      "likes": "1081",
+      "danping": "35",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签原图印作『弹幕.霸总』，中间小点位于基线附近、疑为英文句点『.』（非中文间隔号『·』），5倍放大仍不能定，按所见照录为半角点，CSV按规则转为『弹幕/霸总』，降级medium；作者『黄苏苏』末两字形近『苏苏』，一并存疑。书名、喜欢1081、评论数量35清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "弹幕.霸总",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 8,
+      "posted_date": "12.03",
+      "tags": [
+        "大女主"
+      ],
+      "title": "末世前女主来我超市赊账囤货",
+      "author": "温茶",
+      "likes": "2989",
+      "danping": "34",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "4倍局部放大确认书名『赊账囤货』（贝字旁两字均为赊/账），末世/大女主、作者『温茶』、喜欢2989、评论数量34 均清晰。",
+      "source_columns": {
+        "时空": "末世",
+        "类型": "言情",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 9,
+      "posted_date": "12.02",
+      "tags": [
+        "大女主",
+        "家庭"
+      ],
+      "title": "女儿的八百块钱生活费",
+      "author": "坏纸鸢",
+      "likes": "421",
+      "danping": "10",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "类型列原图印作『言情?』（末尾英文问号，6倍放大确认，照录不改）；标签中间点同第7行，疑为半角『.』，照录；作者第三字放大后取『鸢』（纸鸢），形近字未完全排除，降级medium。书名、喜欢421、评论数量10清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情?",
+        "标签题材_原图分隔": "大女主.家庭",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 10,
+      "posted_date": "12.02",
+      "tags": [
+        "现实情感"
+      ],
+      "title": "前雾散尽",
+      "author": "质数十三",
+      "likes": "2130",
+      "danping": "33",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "5倍局部放大确认书名『前雾散尽』（第二字雨字头『雾』）、作者『质数十三』、喜欢2130、评论数量33 均清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "类型": "言情",
+        "标签题材_原图分隔": "现实情感",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    }
+  ],
+  "analysis_boundary": "Single-cover OCR of a third-party public 新书榜 screenshot. Book/author names and counts are best-effort transcription from an embedded low-resolution table, not verified against the original platform; several glyphs flagged medium/low remain ambiguous. Per-note ID could not be extracted from the profile DOM, so no note_id is asserted; a stable cover-image identifier is recorded instead. This cover literally prints a 9-column layout with 时空/类型 extra columns and NO '弹评' and NO '评论现状' column; the printed '评论数量' numbers are stored in the 'danping' schema field verbatim and are not an 弹评 label. Qualitative comment_status is empty because no such column is printed. Do not treat as official ranking or as read book text. No full text of any work is stored."
+}
