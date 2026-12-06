@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-06",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "婚满两年，他终于能取我的肾",
+      "category": "精品短篇",
+      "heat_display": "165万热度",
+      "work_url": "https://www.ishugui.com/book/11010590224"
+    },
+    {
+      "rank": 2,
+      "title": "长风不渡旧时雨",
+      "category": "精品短篇",
+      "heat_display": "131万热度",
+      "work_url": "https://www.ishugui.com/book/11010495816"
+    },
+    {
+      "rank": 3,
+      "title": "听不懂好赖话的我，听话的跑路了",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010590013"
+    },
+    {
+      "rank": 4,
+      "title": "他朝春归，我已成木",
+      "category": "精品短篇",
+      "heat_display": "121万热度",
+      "work_url": "https://www.ishugui.com/book/11010591316"
+    },
+    {
+      "rank": 5,
+      "title": "全网骂我捞女三年，我只花过他三十七块五",
+      "category": "精品短篇",
+      "heat_display": "118万热度",
+      "work_url": "https://www.ishugui.com/book/11010592054"
+    },
+    {
+      "rank": 6,
+      "title": "六度红衣替卿险，一夜灯尽不逢君",
+      "category": "精品短篇",
+      "heat_display": "116万热度",
+      "work_url": "https://www.ishugui.com/book/11010590208"
+    },
+    {
+      "rank": 7,
+      "title": "听不懂好赖话的我，胜在听话",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010591044"
+    },
+    {
+      "rank": 8,
+      "title": "我停在十七岁的门外",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010589964"
+    },
+    {
+      "rank": 9,
+      "title": "嫁给竹马医生四年才知是骗局，我销户出国，他却疯了",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010592452"
+    },
+    {
+      "rank": 10,
+      "title": "不见桐花万里路",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010401024"
+    }
+  ]
+}
