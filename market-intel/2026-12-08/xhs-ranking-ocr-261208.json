@@ -1,0 +1,264 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-08",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "In this profile DOM every section.note-item had data-note-id='' and a.cover/a.title href pointed back to /user/profile/... with an xsec_token rather than /explore/<id>. No per-note ID is asserted; a stable cover-image identifier is recorded instead (cover_image_id below), consistent with the 2026-12-04/12-06/12-07 runs.",
+    "cover_image_id": "1040g3k0328gfqotl1c005qjefsrkoc005cmuid0",
+    "cover_image_url_signed": "https://sns-web-i10.rednotecdn.com/202612080923/88495224ad752bf263da4ca3b97b60c2/notes_pre_post/1040g3k0328gfqotl1c005qjefsrkoc005cmuid0!nc_n_webp_mw_1",
+    "note_title": "呼开单榜261208",
+    "note_title_basis": "Title read verbatim from the refreshed profile card; prefix glyph rendered as '呼' in this session's DOM (older cards in the same list show '🐯').",
+    "note_posted_date_basis": "note title suffix 261208 interpreted as 2026-12-08 Asia/Shanghai; unverified against platform timestamp",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "profile page used because per-note explore URL was unavailable; xsec_token omitted from public export. The browser was redirected to www.rednote.com during this session.",
+    "post_likes": 3,
+    "post_likes_basis": "value shown on the user profile note card after reload at collection time (3)",
+    "dedup_basis": "Repository-wide grep found no '261208' and no cover image id; market-intel/2026-12-08 did not exist before this run. Title suffix 261208 is the maximum among all ranking-titled notes on the refreshed profile (other cards: 呼新书榜261207, 开单榜261207, 呼开单榜261205, 新书榜261206, ...). Last stored run was 261207."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was NOT running at task start and the bridge reported no connected tab. Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge recovered automatically (no 'reconnect' clicked). The profile tab was RELOADED before extraction to defeat cache. Login state valid: full note list readable after reload. '呼开单榜261208' had the maximum date suffix and was selected.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (640x384 webp), upscaled 3x with ffmpeg lanczos to 1920x1152, then sliced into left/mid/right halves at 2x plus per-row and per-field crops at 3x-4x (long title of row 9, author of row 5 and row 10, anomalous posted_date of row 7, tag dots and ambiguous glyphs).",
+    "ocr_uncertainty_note": "Ambiguous glyphs flagged per item: row5 author third glyph, row7 posted_date '250909' (6-digit, semantically anomalous but digit-by-digit confirmed), row9 literal '?' in 言情类型, row10 author second glyph. Tag separator dots were magnified 6x and recorded as halfwidth '.' per appearance; halfwidth/fullwidth cannot be proven from pixels alone. No glyph was resolved by guessing. Semantically odd strings (250909, 言情?, 双男主) are transcribed verbatim.",
+    "column_layout_note": "THIS cover is a '开单榜' with NINE printed columns: 排名 / 发布时间 / 标签题材 / 时空 / 言情类型 / 书名 / 作者名 / 喜欢 / 评论数量. It has NO '弹评' column and NO '评论现状' column. Per the fixed 8-column schema, likes->likes, the 9th printed column '评论数量'->danping (verbatim numbers, NOT an 弹评 label), and comment_status is left empty because no such column exists on this cover. The extra columns 时空 and 言情类型 are preserved verbatim in each item's source_columns; they are NOT merged into the fixed CSV/schema fields or into tags.",
+    "column7_note": "This cover's printed 9th column is '评论数量' (not '弹评'), with values 279/100/945/315/180/372/1187/56/69/47. They are stored in the schema field 'danping' verbatim. This is NOT an 弹评 label and NOT fabricated — it is the literal value under the printed '评论数量' column."
+  },
+  "parsing": {
+    "ranking_scope": "single screenshot of one daily 开单榜 table; not the full platform ranking",
+    "columns": [
+      "rank",
+      "posted_date",
+      "tags",
+      "title",
+      "author",
+      "likes",
+      "danping",
+      "comment_status"
+    ],
+    "column_semantics_note": "likes is the numeric count printed under '喜欢'; danping holds the numeric value printed under this cover's 9th column '评论数量'; comment_status is empty because no '评论现状' column is printed on this cover.",
+    "tags_normalization": "original '.' separators (追妻.白月光, 虐文.现实情感, 追妻.替身) rendered as '/' in CSV and split into tag tokens in the tags array; the extra 时空 and 言情类型 columns are NOT merged into tags and are preserved per item in source_columns",
+    "parse_status": "OCR_TRANSCRIBED_UNVERIFIED_GLYPHS"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "posted_date": "12.01",
+      "tags": [
+        "追妻",
+        "白月光"
+      ],
+      "title": "惊春",
+      "author": "抹茶时光",
+      "likes": "2.2万",
+      "danping": "279",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "标签『追妻.白月光』中间点号位于基线附近，6倍放大后按所见照录为半角点；时空古代、言情类型言情、书名『惊春』、作者『抹茶时光』、喜欢2.2万、评论数量279 逐字清晰。",
+      "source_columns": {
+        "时空": "古代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "追妻.白月光",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 2,
+      "posted_date": "12.01",
+      "tags": [
+        "虐文",
+        "现实情感"
+      ],
+      "title": "两条杠后",
+      "author": "大可一",
+      "likes": "2362",
+      "danping": "100",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "标签首字放大确认为『虐文』（非『虚文』），分隔点按所见照录为半角点；书名『两条杠后』第三字为木旁『杠』（非提手『扛』）；作者『大可一』、喜欢2362、评论数量100 清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "虐文.现实情感",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 3,
+      "posted_date": "11.23",
+      "tags": [
+        "追妻",
+        "替身"
+      ],
+      "title": "见夏",
+      "author": "跑跑",
+      "likes": "1.1万",
+      "danping": "945",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "标签『追妻.替身』分隔点照录；书名『见夏』、作者『跑跑』、喜欢1.1万（万字照录）、评论数量945 逐字清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "追妻.替身",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 4,
+      "posted_date": "12.03",
+      "tags": [
+        "白月光"
+      ],
+      "title": "坏男孩，您别跑",
+      "author": "纯夜",
+      "likes": "2.2万",
+      "danping": "315",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名『坏男孩，您别跑』逗号为全角『，』、第二人称为『您』，均按所见照录；作者『纯夜』、喜欢2.2万、评论数量315 清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "白月光",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 5,
+      "posted_date": "12.03",
+      "tags": [
+        "病娇"
+      ],
+      "title": "寂寞的季节",
+      "author": "蒙娜丽",
+      "likes": "4494",
+      "danping": "180",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名『寂寞的季节』、时空现代、言情类型『双男主』、喜欢4494、评论数量180 清晰；作者名放大后读作『蒙娜丽』三字，第三字形略糊，降级medium。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "双男主",
+        "标签题材_原图分隔": "病娇",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 6,
+      "posted_date": "11.17",
+      "tags": [
+        "大女主"
+      ],
+      "title": "我的名字",
+      "author": "有凤",
+      "likes": "8548",
+      "danping": "372",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名『我的名字』、作者『有凤』、喜欢8548、评论数量372 逐字清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 7,
+      "posted_date": "250909",
+      "tags": [
+        "追妻火葬场"
+      ],
+      "title": "十年星光",
+      "author": "大福大喜",
+      "likes": "2.7万",
+      "danping": "1187",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "发布时间原图印作6位数字『250909』（其余行均为12.xx/11.xx的月.日格式），4倍局部逐位确认为2-5-0-9-0-9，语义反常但照录不改写、不猜测含义；书名『十年星光』、作者『大福大喜』、喜欢2.7万、评论数量1187 清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "追妻火葬场",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 8,
+      "posted_date": "12.04",
+      "tags": [
+        "艳遇世情"
+      ],
+      "title": "我的极品空姐",
+      "author": "今今",
+      "likes": "1223",
+      "danping": "56",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "标签『艳遇世情』、书名『我的极品空姐』、作者『今今』、喜欢1223、评论数量56 逐字清晰。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情",
+        "标签题材_原图分隔": "艳遇世情",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 9,
+      "posted_date": "11.29",
+      "tags": [
+        "大女主"
+      ],
+      "title": "嫌我俗气又拜金，我和婆婆双双跑路了",
+      "author": "仙女棒",
+      "likes": "2730",
+      "danping": "69",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名两行显示『嫌我俗气又拜金，我和婆婆双双跑路了』，逗号为全角『，』照录；言情类型列原图印作『言情?』（末尾英文问号，照录不改）；作者『仙女棒』、喜欢2730、评论数量69 清晰；因末尾『?』语义反常降为medium。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "言情?",
+        "标签题材_原图分隔": "大女主",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    },
+    {
+      "rank": 10,
+      "posted_date": "11.19",
+      "tags": [
+        "豪门霸总"
+      ],
+      "title": "网恋对象是蓝环章鱼",
+      "author": "冷絮",
+      "likes": "3035",
+      "danping": "47",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名『网恋对象是蓝环章鱼』、标签『豪门霸总』、言情类型『双男主』、喜欢3035、评论数量47 清晰；作者名两字放大后读作『冷絮』，第二字笔画略糊，降级medium。",
+      "source_columns": {
+        "时空": "现代",
+        "言情类型": "双男主",
+        "标签题材_原图分隔": "豪门霸总",
+        "源表头第9列": "评论数量",
+        "评评论现状列": "本图无此列"
+      }
+    }
+  ],
+  "analysis_boundary": "Single-cover OCR of a third-party public 开单榜 screenshot. Book/author names and counts are best-effort transcription from an embedded low-resolution table, not verified against the original platform; several glyphs flagged medium remain ambiguous. Per-note ID could not be extracted from the profile DOM, so no note_id is asserted; a stable cover-image identifier is recorded instead. This cover literally prints a 9-column layout with 时空/言情类型 extra columns and NO '弹评' and NO '评论现状' column; the printed '评论数量' numbers are stored in the 'danping' schema field verbatim and are not an 弹评 label. Qualitative comment_status is empty because no such column is printed. Do not treat as official ranking or as read book text. No full text of any work is stored."
+}
