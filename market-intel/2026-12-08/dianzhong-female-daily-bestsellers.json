@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-08",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "全网骂我捞女三年，我只花过他三十七块五",
+      "category": "精品短篇",
+      "heat_display": "132万热度",
+      "work_url": "https://www.ishugui.com/book/11010592054"
+    },
+    {
+      "rank": 2,
+      "title": "追他粘他主动要报恩的狐狸精飞升成仙后，裴总悔疯了",
+      "category": "精品短篇",
+      "heat_display": "128万热度",
+      "work_url": "https://www.ishugui.com/book/11010588959"
+    },
+    {
+      "rank": 3,
+      "title": "残烛孤影负前誓",
+      "category": "精品短篇",
+      "heat_display": "126万热度",
+      "work_url": "https://www.ishugui.com/book/11010361446"
+    },
+    {
+      "rank": 4,
+      "title": "借药时他声声哀求说只疼一瞬，取走后世间再无九转莲",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010594490"
+    },
+    {
+      "rank": 5,
+      "title": "旧诺埋进枯梅雪，血莲也谢，我与故人死生不复见",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010586144"
+    },
+    {
+      "rank": 6,
+      "title": "老公是魅魔又如何，我只是个没有感情的男德管理员啊",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010592063"
+    },
+    {
+      "rank": 7,
+      "title": "忘尘将尽，合欢满身，我也不再等宫墙里的白头",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010592202"
+    },
+    {
+      "rank": 8,
+      "title": "二选一的玉佩，却没有一枚是为了留下我",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010594398"
+    },
+    {
+      "rank": 9,
+      "title": "听不懂好赖话的我，胜在听话",
+      "category": "精品短篇",
+      "heat_display": "110万热度",
+      "work_url": "https://www.ishugui.com/book/11010591044"
+    },
+    {
+      "rank": 10,
+      "title": "他在西北有了新家，我选择成全他",
+      "category": "精品短篇",
+      "heat_display": "110万热度",
+      "work_url": "https://www.ishugui.com/book/11010592691"
+    }
+  ]
+}
