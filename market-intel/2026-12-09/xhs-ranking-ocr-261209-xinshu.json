@@ -1,0 +1,262 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-10",
+  "ranking_date": "2026-12-09",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "6b18b81c00000000140211a3",
+    "note_id_availability": "AVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "Refreshed profile DOM exposed non-empty data-note-id and /user/profile/<uid>/<note_id> href for this card; note detail URL redirected to rednote.com/discovery/item/<same note_id>, confirming the id.",
+    "cover_image_id": "1040g3k0328hqladv1i005qjefsrkoc00u8a6178",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612100940/a0e9cf5a68e7f93e953220ba70ebbc8b/notes_pre_post/1040g3k0328hqladv1i005qjefsrkoc00u8a6178!nc_n_webp_mw_1",
+    "note_title": "呼新书榜261209",
+    "note_title_basis": "Title read verbatim from the refreshed profile card after reload; note detail page showed the same title.",
+    "note_posted_date_basis": "Title suffix 261209 => 2026-12-09 Asia/Shanghai. Detail page showed '昨天 10:08 山东' when collected on 2026-12-10, consistent with 12-09 and confirming this post appeared AFTER the 2026-12-09 09:40 collection of the same-date 开单榜.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from public export.",
+    "post_likes": null,
+    "post_likes_basis": "NOT AVAILABLE: the refreshed profile card's .like-wrapper .count was empty for this note and the detail page did not expose a like count (only '评论3' was visible). No number was inferred or fabricated.",
+    "dedup_basis": "Repository-wide grep found no note_id '6b18b81c00000000140211a3' and no cover image id '1040g3k0328hqladv1i005qjefsrkoc00u8a6178'. market-intel/2026-12-09 already held the DIFFERENT 开单榜 note 6b18ad47000000002501fe27 (xhs-ranking-ocr-261209.csv/.json), so this distinct 新书榜 note is a new, previously unstored ranking. Files use a '-xinshu' suffix to avoid overwriting the earlier same-date evidence."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was not running at task start; launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension, bridge recovered automatically (no 'reconnect' clicked). A fresh profile tab was opened and RELOADED before extraction to defeat cache. Login state valid: full note list readable. Top ranking card after reload was 呼新书榜261209; ranking cards with 261209 appeared twice (新书榜 and 开单榜), the 新书榜 card was topmost and its note_id was absent from the repo.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (webp), upscaled 3x with ffmpeg lanczos, then sliced into header/left-columns/mid-columns/right-columns plus per-row 4x-10x crops. Ambiguous glyphs were additionally compared against rendered candidate glyphs (SimHei/msyhbd) by pixel-similarity templates.",
+    "ocr_uncertainty_note": "Ambiguous glyphs flagged per item: row4 punctuation, row6 title final glyph and author, row7 author second glyph, row9 title third glyph, row10 author final glyph. Halfwidth/fullwidth of punctuation cannot be proven from pixels alone where present. No glyph was resolved by guessing; semantically odd strings are transcribed verbatim.",
+    "column_layout_note": "THIS cover is a '新书榜' with NINE printed columns: 排名 / 发布时间 / 标签题材 / 时空 / 类型 / 书名 / 作者名 / 喜欢 / 评论数量. Note the 5th header is '类型', not '言情类型'. It has NO '弹评' column and NO '评论现状' column. Per the fixed 8-column schema, likes->likes, the 9th printed column '评论数量'->danping (verbatim numbers), and comment_status is left empty because no such column exists on this cover. Extra printed columns 时空 and 类型 are preserved verbatim in each item's source_columns; they are NOT merged into the fixed CSV/schema fields or into tags.",
+    "column7_note": "This cover's printed 9th column is '评论数量' (comment count), not '弹评'. Its numeric values are stored verbatim in the schema's danping field. This is NOT the danping metric, NOT a zero/missing value, and NOT fabrication: disclosed here so downstream users do not read these numbers as 弹评 counts."
+  },
+  "parsing": {
+    "ranking_scope": "Single cover image of the ranking post '呼新书榜261209', 10 data rows (rank 1-10).",
+    "columns": [
+      "排名",
+      "发表时间",
+      "标签题材",
+      "书名",
+      "作者名",
+      "喜欢",
+      "弹评",
+      "评论现状"
+    ],
+    "parse_status": "PARSED_WITH_UNCERTAIN_GLYPHS",
+    "column_semantics_note": "Fixed 8-column schema retained. On this cover the 7th printed data column is '喜欢'->likes and the 9th printed column is '评论数量'->danping; no '弹评' and no '评论现状' columns exist. Extra printed columns 时空 and 类型 kept in source_columns only, not merged into tags or the fixed fields."
+  },
+  "items": [
+    {
+      "rank": "1",
+      "posted_date": "12.06",
+      "tags": [
+        "现实情感"
+      ],
+      "title": "超薄的秘密",
+      "author": "王大可以",
+      "likes": "997",
+      "danping": "20",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "标签题材原样": "现实情感",
+        "时空": "现代",
+        "类型": "悬疑",
+        "发布时间": "12.06",
+        "第9列评论数量原样": "20"
+      }
+    },
+    {
+      "rank": "2",
+      "posted_date": "12.05",
+      "tags": [
+        "白月光"
+      ],
+      "title": "隐藏属性",
+      "author": "乔裕",
+      "likes": "3163",
+      "danping": "70",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "标签题材原样": "白月光",
+        "时空": "现代",
+        "类型": "言情",
+        "发布时间": "12.05",
+        "第9列评论数量原样": "70"
+      }
+    },
+    {
+      "rank": "3",
+      "posted_date": "12.05",
+      "tags": [
+        "病娇"
+      ],
+      "title": "重力系病娇另有其人",
+      "author": "爱吃糖",
+      "likes": "2528",
+      "danping": "37",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "标签题材原样": "病娇",
+        "时空": "现代",
+        "类型": "言情",
+        "发布时间": "12.05",
+        "第9列评论数量原样": "37"
+      }
+    },
+    {
+      "rank": "4",
+      "posted_date": "12.03",
+      "tags": [
+        "白月光"
+      ],
+      "title": "坏男孩，您别跑",
+      "author": "纯夜",
+      "likes": "2.4万",
+      "danping": "331",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "标题中的逗号按高倍图所见照录为中文逗号；书名与 12-09 开单榜第4行同题，非本图复制。",
+      "source_columns": {
+        "标签题材原样": "白月光",
+        "时空": "现代",
+        "类型": "言情",
+        "发布时间": "12.03",
+        "第9列评论数量原样": "331"
+      }
+    },
+    {
+      "rank": "5",
+      "posted_date": "12.04",
+      "tags": [
+        "校园"
+      ],
+      "title": "初色遇雨",
+      "author": "姜小生",
+      "likes": "2163",
+      "danping": "47",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "标签题材原样": "校园",
+        "时空": "现代",
+        "类型": "言情",
+        "发布时间": "12.04",
+        "第9列评论数量原样": "47"
+      }
+    },
+    {
+      "rank": "6",
+      "posted_date": "12.05",
+      "tags": [
+        "白月光"
+      ],
+      "title": "一笑面别",
+      "author": "九饼",
+      "likes": "450",
+      "danping": "16",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名第4字按5x-10x局部与黑体候选字形模板比对取「别」（相似度高于剧/到/判），语义反常照录不改写；作者「九饼」第二字笔画糊，取形近最像的「饼」。",
+      "source_columns": {
+        "标签题材原样": "白月光",
+        "时空": "古代",
+        "类型": "言情",
+        "发布时间": "12.05",
+        "第9列评论数量原样": "16"
+      }
+    },
+    {
+      "rank": "7",
+      "posted_date": "12.05",
+      "tags": [
+        "现实情感"
+      ],
+      "title": "春日好景",
+      "author": "傲鹅梦",
+      "likes": "2633",
+      "danping": "40",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "作者第2字取「鹅」（模板比对优于鹤/鹌/娥），原图字形糊，保守降级。",
+      "source_columns": {
+        "标签题材原样": "现实情感",
+        "时空": "古代",
+        "类型": "言情",
+        "发布时间": "12.05",
+        "第9列评论数量原样": "40"
+      }
+    },
+    {
+      "rank": "8",
+      "posted_date": "12.05",
+      "tags": [
+        "大女主"
+      ],
+      "title": "异地恋的重量",
+      "author": "临淮半山",
+      "likes": "530",
+      "danping": "15",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "标签题材原样": "大女主",
+        "时空": "现代",
+        "类型": "言情",
+        "发布时间": "12.05",
+        "第9列评论数量原样": "15"
+      }
+    },
+    {
+      "rank": "9",
+      "posted_date": "12.05",
+      "tags": [
+        "青梅竹马"
+      ],
+      "title": "月落昭回",
+      "author": "月鹿",
+      "likes": "555",
+      "danping": "45",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名第3字按字形取「昭」（非「照」）。",
+      "source_columns": {
+        "标签题材原样": "青梅竹马",
+        "时空": "古代",
+        "类型": "言情",
+        "发布时间": "12.05",
+        "第9列评论数量原样": "45"
+      }
+    },
+    {
+      "rank": "10",
+      "posted_date": "12.06",
+      "tags": [
+        "脑洞"
+      ],
+      "title": "重力系不再强制垂耳兔保镖后",
+      "author": "酒千觞",
+      "likes": "801",
+      "danping": "40",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "作者第3字按高倍像素与候选字形模板比对取「觞」（优于筋/觔/觚），字形仍糊，保守降级；书名按所见照录「垂耳兔保镖后」。",
+      "source_columns": {
+        "标签题材原样": "脑洞",
+        "时空": "架空",
+        "类型": "言情",
+        "发布时间": "12.06",
+        "第9列评论数量原样": "40"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one ranking screenshot, not a platform API export. Glyphs were read visually from an upscaled image; uncertain glyphs are marked medium and were not independently verified against any authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. The 9th-column numbers are printed '评论数量', not 弹评. Post likes unavailable; not inferred.",
+  "file_variant_note": "Same ranking-date 261209 开单榜 was already stored at xhs-ranking-ocr-261209.csv/.json in this directory; this distinct 新书榜 note uses '-xinshu'-suffixed filenames, preserving both records without overwrite."
+}
