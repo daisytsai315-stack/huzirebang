@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-10",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "嫁给竹马医生四年才知是骗局，我销户出国，他却疯了",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010592452"
+    },
+    {
+      "rank": 2,
+      "title": "听不懂好赖话的我，胜在听话",
+      "category": "精品短篇",
+      "heat_display": "115万热度",
+      "work_url": "https://www.ishugui.com/book/11010591044"
+    },
+    {
+      "rank": 3,
+      "title": "残烛孤影负前誓",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010361446"
+    },
+    {
+      "rank": 4,
+      "title": "云昭沉火，人间尽是迟来悔",
+      "category": "精品短篇",
+      "heat_display": "113万热度",
+      "work_url": "https://www.ishugui.com/book/11010592104"
+    },
+    {
+      "rank": 5,
+      "title": "他朝春归，我已成木",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010591316"
+    },
+    {
+      "rank": 6,
+      "title": "全网骂我捞女三年，我只花过他三十七块五",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010592054"
+    },
+    {
+      "rank": 7,
+      "title": "蒙特利尔没有春天",
+      "category": "精品短篇",
+      "heat_display": "111万热度",
+      "work_url": "https://www.ishugui.com/book/11010595908"
+    },
+    {
+      "rank": 8,
+      "title": "不用等他死，我也能上天了",
+      "category": "精品短篇",
+      "heat_display": "110万热度",
+      "work_url": "https://www.ishugui.com/book/11010595832"
+    },
+    {
+      "rank": 9,
+      "title": "他失忆时说爱我，清醒后嫌我难缠",
+      "category": "精品短篇",
+      "heat_display": "110万热度",
+      "work_url": "https://www.ishugui.com/book/11010576117"
+    },
+    {
+      "rank": 10,
+      "title": "未婚夫拿命换重逢时，我已饮尽孟婆汤",
+      "category": "精品短篇",
+      "heat_display": "107万热度",
+      "work_url": "https://www.ishugui.com/book/11010591643"
+    }
+  ]
+}
