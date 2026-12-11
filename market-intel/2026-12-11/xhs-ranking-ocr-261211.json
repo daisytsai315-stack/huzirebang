@@ -1,0 +1,272 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-11",
+  "ranking_date": "2026-12-11",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "On the refreshed profile DOM every card had data-note-id=\"\" and a.cover href pointing back to /user/profile/<uid>/?xsec_token=... (not /explore/<note_id>). No note_id could be obtained without fabricating; cover image id is used as the stable dedup key instead.",
+    "cover_image_id": "1040g3k8328k9vgr1is705qjefsrkoc00rrj88s0",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612110936/316b12203627a7e371bef98c5f488026/notes_pre_post/1040g3k8328k9vgr1is705qjefsrkoc00rrj88s0!nc_n_webp_mw_1",
+    "note_title": "🐯呼开单榜261211",
+    "note_title_basis": "Title read verbatim from the top card of the refreshed profile list after reload; prefix read as 🐯呼 per the live DOM text.",
+    "note_posted_date_basis": "Title suffix 261211 => 2026-12-11 Asia/Shanghai; this was the largest date suffix on the profile and newer than the last stored 261210.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": 3,
+    "post_likes_basis": "Profile card .like-wrapper .count read '3' on the refreshed page after reload.",
+    "dedup_basis": "Repository-wide grep found no cover image id '1040g3k8328k9vgr1is705qjefsrkoc00rrj88s0' and no '261211' string under market-intel; market-intel/2026-12-11 did not exist. Last stored ranking was 261210, so this is a new, previously unstored ranking."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was not running at task start. Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge auto-recovered (no 'reconnect' clicked). The profile tab was RELOADED before extraction to defeat cache. Login state valid: full note list of 绿酱(过稿就改名) was readable. Top card after reload was 呼开单榜261211.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (webp) via curl, upscaled 3x with ffmpeg lanczos to 1920x1218, then sliced into header/left/right halves plus per-column and per-row 4x-7x crops; header and ambiguous glyphs re-read multiple times.",
+    "ocr_uncertainty_note": "Ambiguous items flagged medium per row: row1 author final glyph, row3/row5/row8 tag dot shape (halfwidth '.' vs middle dot '·' undecidable from pixels), row4 semantically odd tag, row9 anomalous 6-digit posted date. No glyph was resolved by guessing; semantically odd strings are transcribed verbatim.",
+    "column_layout_note": "THIS cover is a '开单榜' with EIGHT printed columns: 发布时间 / 标签题材 / 时空 / 言情类型 / 书名 / 作者 / 喜欢 / 评论. It is the first run in this task's history with NO printed 排名 column and only 8 columns (prior 开单榜/新书榜 covers had 9 including 排名). It also has NO '弹评' column and NO '评论现状' column. Per the fixed 8-column schema: 发布时间->posted_date, 标签题材->tags, 书名->title, 作者->author, 喜欢->likes, the 8th printed column '评论'->danping (verbatim numbers), comment_status left empty because no such column exists. Extra printed columns 时空 and 言情类型 are preserved verbatim in each item's source_columns; they are NOT merged into tags or the fixed fields.",
+    "column7_note": "This cover's printed 8th (last) column is '评论' (comment count), not '弹评'. Its numeric values are stored verbatim in the schema's danping field for schema compatibility. This is NOT the danping metric, NOT a zero/missing value, and NOT fabrication; disclosed so downstream users do not read these numbers as 弹评 counts.",
+    "rank_note": "NO 排名 column is printed on this cover. The rank field (1-10) is the cover's row order, NOT a verbatim printed glyph, and each item carries rank_basis stating this. It was not invented as a printed value."
+  },
+  "parsing": {
+    "ranking_scope": "Single cover image of ranking post '🐯呼开单榜261211', 10 data rows. No printed rank column; rows are in cover order.",
+    "columns": [
+      "排名",
+      "发表时间",
+      "标签题材",
+      "书名",
+      "作者名",
+      "喜欢",
+      "弹评",
+      "评论现状"
+    ],
+    "parse_status": "PARSED_WITH_UNCERTAIN_GLYPHS",
+    "column_semantics_note": "Fixed 8-column schema retained for compatibility. On this cover the 7th printed column '喜欢'->likes and the 8th printed column '评论'->danping; no '弹评' and no '评论现状' columns exist. No printed '排名' column: rank is row order with per-item rank_basis. Extra printed columns 时空 and 言情类型 kept in source_columns only, not merged into tags or fixed fields."
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.03",
+      "tags": [
+        "病娇"
+      ],
+      "title": "寂寞的季节",
+      "author": "蒙娜丽",
+      "likes": "7806",
+      "danping": "292",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "作者末字放大后按笔画取「丽」；同作者名在历史 261208 曾记字形略糊，保守降级。",
+      "source_columns": {
+        "发布时间原样": "12.03",
+        "标签题材原样": "病娇",
+        "时空": "现代",
+        "言情类型": "双男主",
+        "末列评论原样": "292"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.07",
+      "tags": [
+        "大女主"
+      ],
+      "title": "臣服",
+      "author": "提笔话西柚",
+      "likes": "4704",
+      "danping": "364",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "发布时间原样": "12.07",
+        "标签题材原样": "大女主",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "364"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "11.23",
+      "tags": [
+        "追妻.替身"
+      ],
+      "title": "见夏",
+      "author": "跑跑",
+      "likes": "1.2万",
+      "danping": "1108",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签中的点号为居中实心点，半角句点「.」与间隔号「·」从像素不可确辨，按所见照录为半角；点号不拆分标签。",
+      "source_columns": {
+        "发布时间原样": "11.23",
+        "标签题材原样": "追妻.替身",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "1108"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.04",
+      "tags": [
+        "艳遇世情"
+      ],
+      "title": "我的极品空姐",
+      "author": "今今",
+      "likes": "2001",
+      "danping": "83",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签「艳遇世情」语义反常，高倍图逐字为艳/遇/世/情，照录不改；保守降级。",
+      "source_columns": {
+        "发布时间原样": "12.04",
+        "标签题材原样": "艳遇世情",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "83"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.01",
+      "tags": [
+        "追妻.白月光"
+      ],
+      "title": "惊春",
+      "author": "抹茶时光",
+      "likes": "2.6万",
+      "danping": "318",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签点号形态同第3行不可确辨，按所见照录半角；书名「惊春」高倍图清晰。",
+      "source_columns": {
+        "发布时间原样": "12.01",
+        "标签题材原样": "追妻.白月光",
+        "时空": "古代",
+        "言情类型": "言情",
+        "末列评论原样": "318"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.03",
+      "tags": [
+        "白月光"
+      ],
+      "title": "坏男孩，您别跑",
+      "author": "纯夜",
+      "likes": "2.7万",
+      "danping": "354",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名逗号按高倍图所见照录为中文逗号。",
+      "source_columns": {
+        "发布时间原样": "12.03",
+        "标签题材原样": "白月光",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "354"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "11.17",
+      "tags": [
+        "大女主"
+      ],
+      "title": "我的名字",
+      "author": "有风",
+      "likes": "9314",
+      "danping": "417",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "",
+      "source_columns": {
+        "发布时间原样": "11.17",
+        "标签题材原样": "大女主",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "417"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.01",
+      "tags": [
+        "虐文.现实情感"
+      ],
+      "title": "两条杠后",
+      "author": "大可一",
+      "likes": "2871",
+      "danping": "104",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签首字按虍字头取「虐」；点号形态不可确辨，照录半角。",
+      "source_columns": {
+        "发布时间原样": "12.01",
+        "标签题材原样": "虐文.现实情感",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "104"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "250909",
+      "tags": [
+        "追妻火葬场"
+      ],
+      "title": "十年星光",
+      "author": "大福大喜",
+      "likes": "2.8万",
+      "danping": "1191",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "发布时间「250909」为封面印刷的6位数字，与「MM.DD」格式语义反常，6倍逐位确认后照录不改写。",
+      "source_columns": {
+        "发布时间原样": "250909",
+        "标签题材原样": "追妻火葬场",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "1191"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "ROW_ORDER_NOT_PRINTED: this cover has NO printed 排名 column; rank is the 1-10 row position on the cover, NOT a verbatim printed glyph.",
+      "posted_date": "12.05",
+      "tags": [
+        "白月光"
+      ],
+      "title": "隐藏属性",
+      "author": "乔裕",
+      "likes": "4219",
+      "danping": "94",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "作者末字衤旁+谷，确认「裕」。",
+      "source_columns": {
+        "发布时间原样": "12.05",
+        "标签题材原样": "白月光",
+        "时空": "现代",
+        "言情类型": "言情",
+        "末列评论原样": "94"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one ranking screenshot, not a platform API export. Glyphs were read visually from an upscaled image; uncertain glyphs are marked medium and were not independently verified against any authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. The last-column numbers are printed '评论', stored in danping for schema compatibility but are NOT 弹评. Rank is row order, NOT a printed value. note_id was unavailable on the profile DOM; cover image id is the dedup key. Post likes '3' read from the profile card count."
+}
