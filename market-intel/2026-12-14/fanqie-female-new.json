@@ -1,0 +1,118 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "data_date": "2026-12-14",
+  "observed_at": "2026-12-15T00:08:38+08:00",
+  "source": {
+    "name": "番茄小说趋势分析平台",
+    "authority": "third_party_aggregator",
+    "platform_covered": "番茄小说",
+    "scope": "女频长篇新书榜；不属于番茄短故事榜",
+    "metric_note": "排名和在读数按来源公开页面记录，未与番茄官方逐项核对"
+  },
+  "sections": [
+    {
+      "category": "豪门总裁",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81",
+      "works": [
+        {
+          "rank": 1,
+          "title": "穿成强取豪夺哑巴男主的作精女友",
+          "author": "叶不鸿",
+          "readers_display": "65.8万",
+          "latest_chapter": "番外6：灵魂互换（下）",
+          "status": "连载中",
+          "source_book_id": "7678746037451770905"
+        },
+        {
+          "rank": 2,
+          "title": "娇妻十九岁，禁欲老公上瘾了",
+          "author": "我是香蕉吥呐呐",
+          "readers_display": "44.4万",
+          "latest_chapter": "第120章 人不在又随处可在",
+          "status": "连载中",
+          "source_book_id": "7701551539520801816"
+        },
+        {
+          "rank": 3,
+          "title": "京圈太子嘴上说不碰，一生生一窝",
+          "author": "覃小怀",
+          "readers_display": "41.3万",
+          "latest_chapter": "第110章 还不肯原谅我吗",
+          "status": "连载中",
+          "source_book_id": "7463491970153860120"
+        },
+        {
+          "rank": 4,
+          "title": "老婆嘛，当然是抢来的更香",
+          "author": "从来不挑食",
+          "readers_display": "33.5万",
+          "latest_chapter": "第 105 章 咱们姝姐站起来了！！",
+          "status": "连载中",
+          "source_book_id": "7690771519219174424"
+        },
+        {
+          "rank": 5,
+          "title": "浓情蜜婚",
+          "author": "甜枝饺子",
+          "readers_display": "30.2万",
+          "latest_chapter": "第125章 情人眼里出西施",
+          "status": "连载中",
+          "source_book_id": "7696055105606388798"
+        }
+      ]
+    },
+    {
+      "category": "现言脑洞",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E7%8E%B0%E8%A8%80%E8%84%91%E6%B4%9E",
+      "works": [
+        {
+          "rank": 1,
+          "title": "装纯，每晚都有人发狠想她",
+          "author": "碧优",
+          "readers_display": "52万",
+          "latest_chapter": "第135章 染头",
+          "status": "连载中",
+          "source_book_id": "7694869945712135193"
+        },
+        {
+          "rank": 2,
+          "title": "心机勾引，抢了财阀男主后被强制",
+          "author": "祝越昭",
+          "readers_display": "45万",
+          "latest_chapter": "第79章 阿律，凌晨你跟谁在一起？",
+          "status": "连载中",
+          "source_book_id": "7705779004388690968"
+        },
+        {
+          "rank": 3,
+          "title": "救救！如何阻止男主黑化！",
+          "author": "小清总",
+          "readers_display": "25.4万",
+          "latest_chapter": "第126章 一个童话",
+          "status": "连载中",
+          "source_book_id": "7606218183921372185"
+        },
+        {
+          "rank": 4,
+          "title": "网络假公主但真神豪",
+          "author": "茴香什么豆",
+          "readers_display": "23.6万",
+          "latest_chapter": "第113章 俩演员",
+          "status": "连载中",
+          "source_book_id": "7669081879118613528"
+        },
+        {
+          "rank": 5,
+          "title": "危！她钓的顶级权贵都是疯批变态",
+          "author": "墨墨是墨爷",
+          "readers_display": "18.9万",
+          "latest_chapter": "第104章 对他没兴趣",
+          "status": "连载中",
+          "source_book_id": "7702999175805275198"
+        }
+      ]
+    }
+  ]
+}

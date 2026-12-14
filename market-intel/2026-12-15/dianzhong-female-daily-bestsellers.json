@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-15",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "旧诺埋进枯梅雪，血莲也谢，我与故人死生不复见",
+      "category": "精品短篇",
+      "heat_display": "166万热度",
+      "work_url": "https://www.ishugui.com/book/11010586144"
+    },
+    {
+      "rank": 2,
+      "title": "我与他年少夫妻，却逃不过兰因果絮",
+      "category": "精品短篇",
+      "heat_display": "164万热度",
+      "work_url": "https://www.ishugui.com/book/11010595768"
+    },
+    {
+      "rank": 3,
+      "title": "九十九掌后，我与将军两不相欠",
+      "category": "精品短篇",
+      "heat_display": "162万热度",
+      "work_url": "https://www.ishugui.com/book/11010595912"
+    },
+    {
+      "rank": 4,
+      "title": "残烛孤影负前誓",
+      "category": "精品短篇",
+      "heat_display": "160万热度",
+      "work_url": "https://www.ishugui.com/book/11010361446"
+    },
+    {
+      "rank": 5,
+      "title": "他无愧于心后，我不再画地为牢",
+      "category": "精品短篇",
+      "heat_display": "155万热度",
+      "work_url": "https://www.ishugui.com/book/11010596551"
+    },
+    {
+      "rank": 6,
+      "title": "婚满两年，他终于能取我的肾",
+      "category": "精品短篇",
+      "heat_display": "149万热度",
+      "work_url": "https://www.ishugui.com/book/11010590224"
+    },
+    {
+      "rank": 7,
+      "title": "清景如故，心事阑珊",
+      "category": "精品短篇",
+      "heat_display": "146万热度",
+      "work_url": "https://www.ishugui.com/book/11010599081"
+    },
+    {
+      "rank": 8,
+      "title": "蒙特利尔没有春天",
+      "category": "精品短篇",
+      "heat_display": "139万热度",
+      "work_url": "https://www.ishugui.com/book/11010595908"
+    },
+    {
+      "rank": 9,
+      "title": "蓝冰沉海，璞玉自成光",
+      "category": "精品短篇",
+      "heat_display": "134万热度",
+      "work_url": "https://www.ishugui.com/book/11010595871"
+    },
+    {
+      "rank": 10,
+      "title": "二选一的玉佩，却没有一枚是为了留下我",
+      "category": "精品短篇",
+      "heat_display": "134万热度",
+      "work_url": "https://www.ishugui.com/book/11010594398"
+    }
+  ]
+}
