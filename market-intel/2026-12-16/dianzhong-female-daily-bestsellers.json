@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-16",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "婚满两年，他终于能取我的肾",
+      "category": "精品短篇",
+      "heat_display": "152万热度",
+      "work_url": "https://www.ishugui.com/book/11010590224"
+    },
+    {
+      "rank": 2,
+      "title": "旧诺埋进枯梅雪，血莲也谢，我与故人死生不复见",
+      "category": "精品短篇",
+      "heat_display": "144万热度",
+      "work_url": "https://www.ishugui.com/book/11010586144"
+    },
+    {
+      "rank": 3,
+      "title": "蜜饯哄我饮尽七年毒，江南未到，我先入棺",
+      "category": "精品短篇",
+      "heat_display": "143万热度",
+      "work_url": "https://www.ishugui.com/book/11010596189"
+    },
+    {
+      "rank": 4,
+      "title": "我停在十七岁的门外",
+      "category": "精品短篇",
+      "heat_display": "138万热度",
+      "work_url": "https://www.ishugui.com/book/11010589964"
+    },
+    {
+      "rank": 5,
+      "title": "他无愧于心后，我不再画地为牢",
+      "category": "精品短篇",
+      "heat_display": "135万热度",
+      "work_url": "https://www.ishugui.com/book/11010596551"
+    },
+    {
+      "rank": 6,
+      "title": "梨花落无声，与君长相别",
+      "category": "精品短篇",
+      "heat_display": "131万热度",
+      "work_url": "https://www.ishugui.com/book/11010594594"
+    },
+    {
+      "rank": 7,
+      "title": "二选一的玉佩，却没有一枚是为了留下我",
+      "category": "精品短篇",
+      "heat_display": "125万热度",
+      "work_url": "https://www.ishugui.com/book/11010594398"
+    },
+    {
+      "rank": 8,
+      "title": "蓝冰沉海，璞玉自成光",
+      "category": "精品短篇",
+      "heat_display": "124万热度",
+      "work_url": "https://www.ishugui.com/book/11010595871"
+    },
+    {
+      "rank": 9,
+      "title": "我与他年少夫妻，却逃不过兰因果絮",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010595768"
+    },
+    {
+      "rank": 10,
+      "title": "他朝春归，我已成木",
+      "category": "精品短篇",
+      "heat_display": "121万热度",
+      "work_url": "https://www.ishugui.com/book/11010591316"
+    }
+  ]
+}
