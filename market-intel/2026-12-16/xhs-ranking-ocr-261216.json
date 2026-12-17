@@ -1,0 +1,283 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-17",
+  "ranking_date": "2026-12-16",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "On the refreshed profile DOM after reload, every card's data-note-id was empty and a.cover href pointed back to /user/profile/<uid> (not /explore/<note_id>), so a note_id could not be obtained without fabricating it. Per the anti-fabrication rule note_id is left empty and cover_image_id is used as the stable dedup key.",
+    "cover_image_id": "1040g3k8328rdjlk93kg05qjefsrkoc009tsa5so",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612170845/4d0e73604232df95071e22c0ad35e919/notes_pre_post/1040g3k8328rdjlk93kg05qjefsrkoc009tsa5so!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261216",
+    "note_title_basis": "Title read verbatim from the top card of the refreshed profile list after reload. Two posts shared the largest date suffix 261216: 「🐯新书榜261216」 (top card, likes 13) and 「🐯开单榜261216星期三」 (third card, likes 2). Per SOP step 3 the largest date is taken; for the same-date tie the most recently published (top card) was chosen.",
+    "note_posted_date_basis": "Title suffix 261216 => 2026-12-16 Asia/Shanghai; this was the largest date suffix on the profile and newer than the last stored 261215. Cover signed URL timestamp 202612170845 confirms a fresh 12-17 capture of a 261216 ranking.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": 13,
+    "post_likes_basis": "Profile card .like-wrapper .count read '13' on the refreshed page after reload.",
+    "dedup_basis": "Repository-wide grep found no cover image id '1040g3k8328rdjlk93kg05qjefsrkoc009tsa5so' and no '261216' string under market-intel; market-intel/2026-12-16 did not exist. Last stored ranking was 261215, so this is a new, previously unstored ranking. note_id was unavailable, so dedup relies on cover_image_id."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser not running at task start; bridge reported no connection. Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge auto-recovered (no 'reconnect' clicked). Opened the profile tab and RELOADED before extraction to defeat cache. A login prompt overlay appeared but the full note list and like counts remained readable, confirming a valid logged-in session. Top card after reload was 新书榜261216.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (webp, 640x311) via curl, upscaled 3x with ffmpeg lanczos to 1920x933, then sliced into left column (排名/发布/标签时空) at 2x, type column at 3x, book+author columns at 2x-4x, and ambiguous glyphs (rows 1/3/7/9) at 4x-10x.",
+    "ocr_uncertainty_note": "Ambiguous items flagged medium per row: row2 tag dot halfwidth '.', row2 类型 printed 现实情感 (unlike other rows), row3 book first glyph taken as 枷 (木+加) after 6x zoom but still slightly blurry, row7 author final glyph taken as 鲤 (鱼+里) but right side blurry, row9 author 新冰弹子 semantically odd and slightly blurry. Other rows high confidence.",
+    "column_layout_note": "This cover has only 7 printed columns: 排名/发布/标签时空/类型/书名/作者名/喜欢. Note: the second header is 「发布」 (not 发布时间). It HAS a printed 排名 column. It prints a MERGED column headed 「标签时空」 with tag+era concatenated (e.g. 大女主文.惊悚现代); per the no-fabrication rule it is kept verbatim as ONE token in tags and NOT split. The 4th column header is 「类型」 with values 言情/现实情感. The LAST printed column is 「喜欢」 (likes). There is NO 弹评 column, NO 评论数量 column, and NO 评论现状 column on this cover. Consequently both danping and comment_status are left empty and this is disclosed here, in parsing.column_semantics_note and in analysis_boundary.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢",
+    "merged_tag_era_column": true
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image",
+    "columns": [
+      "排名",
+      "发布",
+      "标签时空",
+      "类型",
+      "书名",
+      "作者名",
+      "喜欢"
+    ],
+    "column_semantics_note": "Table header printed: 排名/发布/标签时空/类型/书名/作者名/喜欢 (7 columns only). The 标签时空 column merges tag+era into one printed cell (e.g. 复仇文.青梅竹马古代); stored verbatim as a single tags token, NOT split. The 4th column 类型 carries 言情 or 现实情感 and is preserved in each item's source_columns, not merged into tags. There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are therefore empty by absence, not by omission. rank is a verbatim printed value.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.13",
+      "tags": [
+        "复仇文.青梅竹马古代"
+      ],
+      "title": "念兹",
+      "author": "姓富名婆",
+      "likes": "2555",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；书名第二字「兹」经4倍放大确认（非「苁」）；作者「姓富名婆」四字按所见照录。",
+      "source_columns": {
+        "发布原样": "12.13",
+        "标签时空原样": "复仇文.青梅竹马古代",
+        "类型原样": "言情",
+        "书名原样": "念兹",
+        "作者名原样": "姓富名婆",
+        "喜欢原样": "2555"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.14",
+      "tags": [
+        "大女主文.惊悚现代"
+      ],
+      "title": "炸裂玉镯",
+      "author": "猫儿这个萌",
+      "likes": "4595",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "标签中点「.」为半角点按所见照录，全角/间隔号不可从像素确辨；类型列本行印「现实情感」与其他行「言情」不同，放大确认照录；书名「炸裂玉镯」确认。",
+      "source_columns": {
+        "发布原样": "12.14",
+        "标签时空原样": "大女主文.惊悚现代",
+        "类型原样": "现实情感",
+        "书名原样": "炸裂玉镯",
+        "作者名原样": "猫儿这个萌",
+        "喜欢原样": "4595"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.12",
+      "tags": [
+        "现实情感现代"
+      ],
+      "title": "枷落潮生",
+      "author": "松松",
+      "likes": "3150",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名首字经6倍放大确认左木旁+右「加」=「枷」（非「柳/伽」），但字形仍略糊故降级；标签中点「.」按所见照录。",
+      "source_columns": {
+        "发布原样": "12.12",
+        "标签时空原样": "现实情感现代",
+        "类型原样": "言情",
+        "书名原样": "枷落潮生",
+        "作者名原样": "松松",
+        "喜欢原样": "3150"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.14",
+      "tags": [
+        "现实情感现代"
+      ],
+      "title": "虐恋情不深",
+      "author": "小夏",
+      "likes": "2485",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名首字「虐」（虍字头）经4倍放大确认；整体清晰。",
+      "source_columns": {
+        "发布原样": "12.14",
+        "标签时空原样": "现实情感现代",
+        "类型原样": "言情",
+        "书名原样": "虐恋情不深",
+        "作者名原样": "小夏",
+        "喜欢原样": "2485"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.12",
+      "tags": [
+        "复仇文.权谋古代"
+      ],
+      "title": "报君黄金台上意",
+      "author": "猪猪的小号",
+      "likes": "3365",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名七字逐字清晰；作者「猪猪的小号」确认。",
+      "source_columns": {
+        "发布原样": "12.12",
+        "标签时空原样": "复仇文.权谋古代",
+        "类型原样": "言情",
+        "书名原样": "报君黄金台上意",
+        "作者名原样": "猪猪的小号",
+        "喜欢原样": "3365"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.14",
+      "tags": [
+        "大女主古代"
+      ],
+      "title": "不相宜",
+      "author": "星河",
+      "likes": "378",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "清晰可辨。",
+      "source_columns": {
+        "发布原样": "12.14",
+        "标签时空原样": "大女主古代",
+        "类型原样": "言情",
+        "书名原样": "不相宜",
+        "作者名原样": "星河",
+        "喜欢原样": "378"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.14",
+      "tags": [
+        "脑洞病娇架空"
+      ],
+      "title": "网恋到了触手boss怎么办",
+      "author": "七玉鲤",
+      "likes": "2168",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名含英文小写「boss」按所见照录；作者末字鱼旁+里取「鲤」，4倍放大后右侧笔画略糊、形近字不能完全绝断故降级。",
+      "source_columns": {
+        "发布原样": "12.14",
+        "标签时空原样": "脑洞病娇架空",
+        "类型原样": "言情",
+        "书名原样": "网恋到了触手boss怎么办",
+        "作者名原样": "七玉鲤",
+        "喜欢原样": "2168"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.14",
+      "tags": [
+        "豪门霸总现代"
+      ],
+      "title": "我哥是重力系妹控",
+      "author": "烟花三月",
+      "likes": "493",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名逐字清晰，含「重力系」；作者「烟花三月」确认。",
+      "source_columns": {
+        "发布原样": "12.14",
+        "标签时空原样": "豪门霸总现代",
+        "类型原样": "言情",
+        "书名原样": "我哥是重力系妹控",
+        "作者名原样": "烟花三月",
+        "喜欢原样": "493"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.13",
+      "tags": [
+        "青梅竹马现代"
+      ],
+      "title": "雪花莲",
+      "author": "新冰弹子",
+      "likes": "1184",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "作者「新冰弹子」字面语义反常，按所见照录不改写；四字笔画略糊故降级。",
+      "source_columns": {
+        "发布原样": "12.13",
+        "标签时空原样": "青梅竹马现代",
+        "类型原样": "言情",
+        "书名原样": "雪花莲",
+        "作者名原样": "新冰弹子",
+        "喜欢原样": "1184"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.14",
+      "tags": [
+        "大女主现代"
+      ],
+      "title": "静水流深",
+      "author": "质数十三",
+      "likes": "823",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「静水流深」清晰；作者「质数十三」确认。",
+      "source_columns": {
+        "发布原样": "12.14",
+        "标签时空原样": "大女主现代",
+        "类型原样": "言情",
+        "书名原样": "静水流深",
+        "作者名原样": "质数十三",
+        "喜欢原样": "823"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one ranking screenshot, not a platform API export. Glyphs were read visually from an upscaled image; uncertain glyphs are marked medium and were not independently verified against any authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. Rank is a verbatim printed value on this cover. The printed 标签时空 column merges tag and era into one token and is not split. This cover has NO 弹评 column, NO 评论数量 column and NO 评论现状 column, so both danping and comment_status are empty — this reflects a genuinely absent column, not an OCR omission and not fabrication. The 类型 column (言情/现实情感) is preserved verbatim in source_columns. note_id was unavailable on the refreshed profile DOM and is left empty per the anti-fabrication rule; cover image id is kept as the stable dedup key. Post likes '13' read from the profile card count."
+}
