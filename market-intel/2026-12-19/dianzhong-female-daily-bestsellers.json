@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-19",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "巴黎的雨不等旧人",
+      "category": "精品短篇",
+      "heat_display": "137万热度",
+      "work_url": "https://www.ishugui.com/book/11010597865"
+    },
+    {
+      "rank": 2,
+      "title": "婚满两年，他终于能取我的肾",
+      "category": "精品短篇",
+      "heat_display": "121万热度",
+      "work_url": "https://www.ishugui.com/book/11010590224"
+    },
+    {
+      "rank": 3,
+      "title": "我们的关系，没有补考",
+      "category": "精品短篇",
+      "heat_display": "116万热度",
+      "work_url": "https://www.ishugui.com/book/11010597449"
+    },
+    {
+      "rank": 4,
+      "title": "他送我不合脚的鞋，我结束将就的婚姻",
+      "category": "精品短篇",
+      "heat_display": "113万热度",
+      "work_url": "https://www.ishugui.com/book/11010590293"
+    },
+    {
+      "rank": 5,
+      "title": "他跟别人结婚那天，我坐上了去南方的列车",
+      "category": "精品短篇",
+      "heat_display": "110万热度",
+      "work_url": "https://www.ishugui.com/book/11010601474"
+    },
+    {
+      "rank": 6,
+      "title": "镇国公府养了个饭桶，赈灾非得吃大米吗？",
+      "category": "精品短篇",
+      "heat_display": "108万热度",
+      "work_url": "https://www.ishugui.com/book/11010603222"
+    },
+    {
+      "rank": 7,
+      "title": "长风不渡旧时雨",
+      "category": "精品短篇",
+      "heat_display": "107万热度",
+      "work_url": "https://www.ishugui.com/book/11010495816"
+    },
+    {
+      "rank": 8,
+      "title": "桃花春景消散那日，我死在忘川的大雪纷飞",
+      "category": "精品短篇",
+      "heat_display": "107万热度",
+      "work_url": "https://www.ishugui.com/book/11010596525"
+    },
+    {
+      "rank": 9,
+      "title": "作精金丝雀饲养指南",
+      "category": "精品短篇",
+      "heat_display": "103万热度",
+      "work_url": "https://www.ishugui.com/book/11010567462"
+    },
+    {
+      "rank": 10,
+      "title": "什么叫我想爬龙床，我只想上饭桌",
+      "category": "精品短篇",
+      "heat_display": "100万热度",
+      "work_url": "https://www.ishugui.com/book/11010599225"
+    }
+  ]
+}
