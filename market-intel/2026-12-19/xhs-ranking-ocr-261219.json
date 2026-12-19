@@ -1,0 +1,284 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-19",
+  "ranking_date": "2026-12-19",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "On the refreshed profile DOM after reload, every card's data-note-id was empty and a.cover href pointed back to /user/profile/<uid> (not /explore/<note_id>), so a note_id could not be obtained without fabricating it. Per the anti-fabrication rule note_id is left empty and cover_image_id is used as the stable dedup key.",
+    "cover_image_id": "1040g3k8328uko5843k805qjefsrkoc003e81on8",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612191506/850ca8a08eefa6a9abfc24a35a9ba121/notes_pre_post/1040g3k8328uko5843k805qjefsrkoc003e81on8!nc_n_webp_mw_1",
+    "note_title": "🐯开单榜261219星期六",
+    "note_title_basis": "Title read verbatim from the top card of the refreshed profile list after reload. It was the unique card with the largest six-digit date suffix 261219; daily non-ranking posts were excluded.",
+    "note_posted_date_basis": "Title suffix 261219 => 2026-12-19 Asia/Shanghai. Cover signed URL timestamp 202612191506 confirms a fresh 2026-12-19 capture of the 261219 ranking.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": 24,
+    "post_likes_basis": "Profile card .like-wrapper .count read '24' on the refreshed page after reload.",
+    "dedup_basis": "Repository-wide grep found no cover image id '1040g3k8328uko5843k805qjefsrkoc003e81on8' and no '261219' string under market-intel before generation. market-intel/2026-12-19 did not exist. Last stored XHS ranking was 261217, so this is a new, previously unstored ranking. note_id was unavailable, so dedup relies on cover_image_id."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was not running at task start. Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge auto-recovered (no 'reconnect' clicked). Selected the existing profile tab and RELOADED before extraction to defeat cache. A login prompt overlay appeared but the full note list and like counts remained readable. Top card after reload was 开单榜261219星期六.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (webp, 640x311) via curl with proxy bypass (proxy 127.0.0.1:10810 was unreachable this run, direct HTTPS worked), upscaled 3x with ffmpeg lanczos to 1920x933, then sliced into left/author/book/mid columns at 2x and疑难 fields (作者凛、书名臣服、标签时空点号) at 3x-4x for glyph verification.",
+    "ocr_uncertainty_note": "All 10 rows were legible in the 3x image and local crops; no unresolved Chinese glyph required a medium/low confidence downgrade. The only non-identity detail is the 间隔号 '·': its presence/absence per row was read verbatim from high-zoom crops, but its halfwidth/fullwidth encoding cannot be distinguished from a raster image and is disclosed per item in ocr_notes.",
+    "column_layout_note": "This cover has 7 printed columns in the order 排名/发布时间/类型/标签时空/书名/作者/喜欢数. NOTE: unlike the 2026-12-17 cover (排名/发布/标签时空/类型/书名/作者名/喜欢), here 类型 is column 3 and 标签时空 is column 4. It HAS a printed 排名 column, and the printed rank order is 1,2,3,5,4,6,7,8,9,10 (rank 5 appears above rank 4) — both digits are stored verbatim. The 标签时空 column merges tag+era into one printed cell; per the no-fabrication rule it is kept verbatim as ONE token in tags (with '·' where printed) and NOT split into separate tag tokens. The 3rd column 类型 carries 言情/双男主/双女主 and is preserved in each item's source_columns, not merged into tags. The LAST printed column is 喜欢数 (likes). There is NO 弹评 column, NO 评论数量 column, and NO 评论现状 column. Consequently both danping and comment_status are left empty and this is disclosed here, in parsing.column_semantics_note and in analysis_boundary.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢数",
+    "merged_tag_era_column": true,
+    "rank_printed_out_of_order": "第4位印5、第5位印4（照录）"
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image",
+    "columns": [
+      "排名",
+      "发布时间",
+      "类型",
+      "标签时空",
+      "书名",
+      "作者",
+      "喜欢数"
+    ],
+    "column_semantics_note": "Table header printed: 排名/发布时间/类型/标签时空/书名/作者/喜欢数 (7 columns only, 类型 before 标签时空). rank is a verbatim printed value; printed sequence is 1,2,3,5,4,6,7,8,9,10 (5 before 4) and is preserved. 发布时间 is a month.day value (e.g. 12.07), not a ranking-date suffix. The 标签时空 column merges tag+era into one printed cell; stored verbatim as a single tags token (with '·' where printed), NOT split. The 类型 column (言情/双男主/双女主) is preserved in source_columns, not merged into tags. There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are therefore empty by absence, not by omission. Likes printed as 1.1万/1.2万/1.7万 are preserved without conversion.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.07",
+      "tags": [
+        "大女主·现代"
+      ],
+      "title": "臣服",
+      "author": "提笔话西柚",
+      "likes": "1.1万",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。 喜欢数印刷为「1.1万」，按所见照录，不换算。",
+      "source_columns": {
+        "发布时间原样": "12.07",
+        "类型原样": "言情",
+        "标签时空原样": "大女主·现代",
+        "书名原样": "臣服",
+        "作者原样": "提笔话西柚",
+        "喜欢数原样": "1.1万"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "11.23",
+      "tags": [
+        "追妻·替身·现代"
+      ],
+      "title": "见夏",
+      "author": "跑跑",
+      "likes": "1.8万",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。 喜欢数印刷为「1.8万」，按所见照录，不换算。",
+      "source_columns": {
+        "发布时间原样": "11.23",
+        "类型原样": "言情",
+        "标签时空原样": "追妻·替身·现代",
+        "书名原样": "见夏",
+        "作者原样": "跑跑",
+        "喜欢数原样": "1.8万"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.15",
+      "tags": [
+        "追妻·白月光·现代"
+      ],
+      "title": "离离",
+      "author": "抹茶时光",
+      "likes": "7775",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。",
+      "source_columns": {
+        "发布时间原样": "12.15",
+        "类型原样": "言情",
+        "标签时空原样": "追妻·白月光·现代",
+        "书名原样": "离离",
+        "作者原样": "抹茶时光",
+        "喜欢数原样": "7775"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.03",
+      "tags": [
+        "病娇霸总·现代"
+      ],
+      "title": "寂寞的季节",
+      "author": "蒙娜丽",
+      "likes": "1.2万",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。 排名列此处印刷为「5」（封面第4/5位印刷顺序为5在前、4在后），照录不改。 喜欢数印刷为「1.2万」，按所见照录，不换算。",
+      "source_columns": {
+        "发布时间原样": "12.03",
+        "类型原样": "双男主",
+        "标签时空原样": "病娇霸总·现代",
+        "书名原样": "寂寞的季节",
+        "作者原样": "蒙娜丽",
+        "喜欢数原样": "1.2万"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.12",
+      "tags": [
+        "病娇·先虐后甜·现代"
+      ],
+      "title": "星晴",
+      "author": "蒙娜丽",
+      "likes": "4214",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。 排名列此处印刷为「4」（封面第4/5位印刷顺序为5在前、4在后），照录不改。",
+      "source_columns": {
+        "发布时间原样": "12.12",
+        "类型原样": "双女主",
+        "标签时空原样": "病娇·先虐后甜·现代",
+        "书名原样": "星晴",
+        "作者原样": "蒙娜丽",
+        "喜欢数原样": "4214"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.15",
+      "tags": [
+        "脑洞·古代"
+      ],
+      "title": "少年游",
+      "author": "陆上凛",
+      "likes": "6918",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。",
+      "source_columns": {
+        "发布时间原样": "12.15",
+        "类型原样": "言情",
+        "标签时空原样": "脑洞·古代",
+        "书名原样": "少年游",
+        "作者原样": "陆上凛",
+        "喜欢数原样": "6918"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.12",
+      "tags": [
+        "追妻大女主现代"
+      ],
+      "title": "七日恋歌",
+      "author": "有风",
+      "likes": "2053",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；该行标签时空列按封面所见无间隔号，照录为连写，未臆加分隔符。",
+      "source_columns": {
+        "发布时间原样": "12.12",
+        "类型原样": "言情",
+        "标签时空原样": "追妻大女主现代",
+        "书名原样": "七日恋歌",
+        "作者原样": "有风",
+        "喜欢数原样": "2053"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.10",
+      "tags": [
+        "脑洞·古代"
+      ],
+      "title": "海棠不惜胭脂色",
+      "author": "肆年",
+      "likes": "6395",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。",
+      "source_columns": {
+        "发布时间原样": "12.10",
+        "类型原样": "言情",
+        "标签时空原样": "脑洞·古代",
+        "书名原样": "海棠不惜胭脂色",
+        "作者原样": "肆年",
+        "喜欢数原样": "6395"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "11.19",
+      "tags": [
+        "豪门霸总·架空"
+      ],
+      "title": "网恋对象是蓝环章鱼",
+      "author": "冷絮",
+      "likes": "7964",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；标签时空列的间隔号按封面所见照录为「·」（中点），半角/全角编码不可从图像区分。",
+      "source_columns": {
+        "发布时间原样": "11.19",
+        "类型原样": "双男主",
+        "标签时空原样": "豪门霸总·架空",
+        "书名原样": "网恋对象是蓝环章鱼",
+        "作者原样": "冷絮",
+        "喜欢数原样": "7964"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.11",
+      "tags": [
+        "病娇霸总现代"
+      ],
+      "title": "男友说他后悔拯救我了",
+      "author": "六六六",
+      "likes": "1.7万",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；该行标签时空列按封面所见无间隔号，照录为连写，未臆加分隔符。 喜欢数印刷为「1.7万」，按所见照录，不换算。",
+      "source_columns": {
+        "发布时间原样": "12.11",
+        "类型原样": "双男主",
+        "标签时空原样": "病娇霸总现代",
+        "书名原样": "男友说他后悔拯救我了",
+        "作者原样": "六六六",
+        "喜欢数原样": "1.7万"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one ranking screenshot (开单榜), not a platform API export. Glyphs were read visually from an upscaled image and local crops; no unresolved uncertain Chinese glyphs remained, and no text was independently verified against an authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. Rank is a verbatim printed value and this cover prints rank 5 above rank 4. The printed 标签时空 column merges tag and era into one token (with '·' where printed) and is not split; the 类型 column (言情/双男主/双女主) is preserved verbatim in source_columns. This cover has NO 弹评 column, NO 评论数量 column and NO 评论现状 column, so both danping and comment_status are empty — this reflects a genuinely absent column, not an OCR omission and not fabrication. Likes '1.1万'/'1.2万'/'1.7万' are preserved as printed rather than converted. note_id was unavailable on the refreshed profile DOM and is left empty per the anti-fabrication rule; cover image id is kept as the stable dedup key. Post likes '24' read from the profile card count."
+}
