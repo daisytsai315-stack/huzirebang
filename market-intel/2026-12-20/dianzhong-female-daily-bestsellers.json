@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-20",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "他失忆时说爱我，清醒后嫌我难缠",
+      "category": "精品短篇",
+      "heat_display": "143万热度",
+      "work_url": "https://www.ishugui.com/book/11010576117"
+    },
+    {
+      "rank": 2,
+      "title": "旧梦绕流年，栀落无声",
+      "category": "精品短篇",
+      "heat_display": "132万热度",
+      "work_url": "https://www.ishugui.com/book/11010599988"
+    },
+    {
+      "rank": 3,
+      "title": "最没用的囤囤鼠儿媳，误打误撞救了全家",
+      "category": "精品短篇",
+      "heat_display": "125万热度",
+      "work_url": "https://www.ishugui.com/book/11010556400"
+    },
+    {
+      "rank": 4,
+      "title": "镇国公府养了个饭桶，赈灾非得吃大米吗？",
+      "category": "精品短篇",
+      "heat_display": "124万热度",
+      "work_url": "https://www.ishugui.com/book/11010603222"
+    },
+    {
+      "rank": 5,
+      "title": "巴黎的雨不等旧人",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010597865"
+    },
+    {
+      "rank": 6,
+      "title": "梨花落无声，与君长相别",
+      "category": "精品短篇",
+      "heat_display": "119万热度",
+      "work_url": "https://www.ishugui.com/book/11010594594"
+    },
+    {
+      "rank": 7,
+      "title": "九命落尘埃，错信帝王半句情",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010598277"
+    },
+    {
+      "rank": 8,
+      "title": "我学不会挽留，所以他把我的告别当成了撒娇",
+      "category": "精品短篇",
+      "heat_display": "109万热度",
+      "work_url": "https://www.ishugui.com/book/11010589406"
+    },
+    {
+      "rank": 9,
+      "title": "我娘是昭阳长公主",
+      "category": "精品短篇",
+      "heat_display": "109万热度",
+      "work_url": "https://www.ishugui.com/book/11010561554"
+    },
+    {
+      "rank": 10,
+      "title": "他追千里，我隔山海",
+      "category": "精品短篇",
+      "heat_display": "109万热度",
+      "work_url": "https://www.ishugui.com/book/11010583632"
+    }
+  ]
+}
