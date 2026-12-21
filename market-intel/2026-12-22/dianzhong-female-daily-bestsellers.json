@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-22",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "我学不会挽留，所以他把我的告别当成了撒娇",
+      "category": "精品短篇",
+      "heat_display": "135万热度",
+      "work_url": "https://www.ishugui.com/book/11010589406"
+    },
+    {
+      "rank": 2,
+      "title": "我娘是昭阳长公主",
+      "category": "精品短篇",
+      "heat_display": "132万热度",
+      "work_url": "https://www.ishugui.com/book/11010561554"
+    },
+    {
+      "rank": 3,
+      "title": "梨花落无声，与君长相别",
+      "category": "精品短篇",
+      "heat_display": "130万热度",
+      "work_url": "https://www.ishugui.com/book/11010594594"
+    },
+    {
+      "rank": 4,
+      "title": "曾许人间第一流，却负当年雪",
+      "category": "精品短篇",
+      "heat_display": "121万热度",
+      "work_url": "https://www.ishugui.com/book/11010596269"
+    },
+    {
+      "rank": 5,
+      "title": "最没用的囤囤鼠儿媳，误打误撞救了全家",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010556400"
+    },
+    {
+      "rank": 6,
+      "title": "九命落尘埃，错信帝王半句情",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010598277"
+    },
+    {
+      "rank": 7,
+      "title": "流年落尽空白首",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010310745"
+    },
+    {
+      "rank": 8,
+      "title": "旧梦绕流年，栀落无声",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010599988"
+    },
+    {
+      "rank": 9,
+      "title": "替白月光续命后，我回到了海岛",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010590229"
+    },
+    {
+      "rank": 10,
+      "title": "他跟别人结婚那天，我坐上了去南方的列车",
+      "category": "精品短篇",
+      "heat_display": "107万热度",
+      "work_url": "https://www.ishugui.com/book/11010601474"
+    }
+  ]
+}
