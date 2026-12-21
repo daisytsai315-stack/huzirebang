@@ -1,0 +1,284 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-21",
+  "ranking_date": "2026-12-20",
+  "file_variant_note": "Filename uses the -xinshu suffix because market-intel/2026-12-20/ already contains xhs-ranking-ocr-261220.csv/.json from yesterday's 开单榜261220 (different cover id ...00acm11hg). This record is a DIFFERENT ranking post (新书榜261220, cover id ...005eo2un8) published the same day; the old evidence file is not overwritten.",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "On the refreshed profile DOM after reload, every card's data-note-id was empty and a.cover href pointed back to /user/profile/<uid> (not /explore/<note_id>), so a note_id could not be obtained without fabricating it. Per the anti-fabrication rule note_id is left empty and cover_image_id is used as the stable dedup key.",
+    "cover_image_id": "1040g3k03290f700c2sl05qjefsrkoc005eo2un8",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612210842/0181dbb427055525939d1c6aa8744633/notes_pre_post/1040g3k03290f700c2sl05qjefsrkoc005eo2un8!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261220星期日",
+    "note_title_basis": "Title read verbatim from the TOP card of the refreshed profile list after reload. Two ranking posts shared the largest six-digit date suffix 261220 (新书榜 likes 16 at top, 开单榜 likes 19 below); per SOP the latest-published (top card) is taken, which is this 新书榜. Daily non-ranking posts were excluded. The 开单榜261220 was already stored yesterday under a different cover id.",
+    "note_posted_date_basis": "Title suffix 261220 => 2026-12-20 Asia/Shanghai. This 新书榜 post was published after yesterday's collection of 开单榜261220 (16:03 on 2026-12-20), appearing as the new top card today. Cover signed URL timestamp 202612210842 is the refresh time, not the posting time.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": 16,
+    "post_likes_basis": "Profile card .like-wrapper .count read '16' on the refreshed page after reload.",
+    "dedup_basis": "Repository-wide grep found no cover image id '1040g3k03290f700c2sl05qjefsrkoc005eo2un8' and no '新书榜261220' string under market-intel before generation. market-intel/2026-12-20 already held only the 开单榜261220 files (cover id ...00acm11hg). This 新书榜261220 is a distinct, previously unstored ranking post. note_id was unavailable, so dedup relies on cover_image_id."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was not running at task start (only unrelated Playwright chromium processes). Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge auto-recovered after ~32s (no 'reconnect' clicked). Opened the profile tab and RELOADED before extraction to defeat cache. Login prompt overlay present but the full note list and like counts remained readable. Top card after reload was 新书榜261220星期日.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (webp, 640x311) via curl direct (proxy bypassed), upscaled 3x with ffmpeg lanczos to 1920x933, then sliced into left columns (rank/date/tag/type) and right columns (author/likes) at 2x, plus title column at 2x and 疑难 fields (行1书名/行8-9书名/行8作者) at 4x-5x for glyph verification.",
+    "ocr_uncertainty_note": "9 of 10 rows fully legible at high zoom. One medium-confidence item: 行8作者 first glyph read as 木旁「栀」 (clear in the 3x whole image but the right component slightly blurred even at 5x), downgraded to medium and disclosed in that item's ocr_notes; no guess presented as certain. The rank order is normal 1..10. 行1书名 uses a Chinese comma and 行6书名 ends with ！, both照录.",
+    "column_layout_note": "This cover has 7 printed columns in the order 排名/发布时间/标签/类型/书名/作者名/喜欢. The 标签 column carries tag+era merged with NO separator dot (e.g. 脑洞现代, 白月光现代, 大女主玄幻) and is kept verbatim as ONE token in tags, NOT split and NOT given an invented '·'. The 类型 column (言情/现实情感) is preserved in each item's source_columns, not merged into tags. It HAS a printed 排名 column in normal 1..10 order (rank_basis=PRINTED_ON_COVER). The LAST printed column is 喜欢 (likes), printed as plain integers (6283/2939/...). There is NO 弹评 column, NO 评论数量 column, and NO 评论现状 column. Consequently both danping and comment_status are left empty and this is disclosed here, in parsing.column_semantics_note and in analysis_boundary.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢",
+    "merged_tag_era_column": true
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image",
+    "columns": [
+      "排名",
+      "发布时间",
+      "标签",
+      "类型",
+      "书名",
+      "作者名",
+      "喜欢"
+    ],
+    "column_semantics_note": "Table header printed: 排名/发布时间/标签/类型/书名/作者名/喜欢 (7 columns). rank is a verbatim printed value in normal 1..10 order. 发布时间 is a month.day value (e.g. 12.18), not a ranking-date suffix. The 标签 column merges tag+era with no separator; stored verbatim as a single tags token, NOT split, no separator invented. The 类型 column (言情/现实情感) is preserved in source_columns, not merged into tags. There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are therefore empty by genuine absence, not by omission. Likes are printed as plain integers and preserved without conversion.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.18",
+      "tags": [
+        "脑洞现代"
+      ],
+      "title": "狐狸报恩，怒不续缘",
+      "author": "姜早早",
+      "likes": "6283",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；行1书名逗号按封面所见为中文逗号「，」，照录。",
+      "source_columns": {
+        "发布时间原样": "12.18",
+        "类型原样": "言情",
+        "标签原样": "脑洞现代",
+        "书名原样": "狐狸报恩，怒不续缘",
+        "作者原样": "姜早早",
+        "喜欢原样": "6283"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "脑洞古代"
+      ],
+      "title": "真公主是个纸扎匠",
+      "author": "苏洛",
+      "likes": "2939",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "脑洞古代",
+        "书名原样": "真公主是个纸扎匠",
+        "作者原样": "苏洛",
+        "喜欢原样": "2939"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "病娇古代"
+      ],
+      "title": "病娇太子的金丝雀却跑路后",
+      "author": "小渚(zhu)酱",
+      "likes": "1782",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；作者名带拼音标注「小渚(zhu)酱」按封面所见照录，括号为半角。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "病娇古代",
+        "书名原样": "病娇太子的金丝雀却跑路后",
+        "作者原样": "小渚(zhu)酱",
+        "喜欢原样": "1782"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "白月光现代"
+      ],
+      "title": "我妈离婚我分手",
+      "author": "瓜吱吱",
+      "likes": "1046",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "白月光现代",
+        "书名原样": "我妈离婚我分手",
+        "作者原样": "瓜吱吱",
+        "喜欢原样": "1046"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "白月光现代"
+      ],
+      "title": "一吻定性",
+      "author": "金墩墩",
+      "likes": "246",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；喜欢数 246 照录。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "白月光现代",
+        "书名原样": "一吻定性",
+        "作者原样": "金墩墩",
+        "喜欢原样": "246"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "重生古代"
+      ],
+      "title": "报恩就该按这种规格报啊！",
+      "author": "耳鱼",
+      "likes": "2623",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；书名末尾感叹号「！」及句内空格按封面所见照录。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "重生古代",
+        "书名原样": "报恩就该按这种规格报啊！",
+        "作者原样": "耳鱼",
+        "喜欢原样": "2623"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "脑洞现代"
+      ],
+      "title": "看见他的桃花债",
+      "author": "安安不吃糖",
+      "likes": "1090",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "脑洞现代",
+        "书名原样": "看见他的桃花债",
+        "作者原样": "安安不吃糖",
+        "喜欢原样": "1090"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.18",
+      "tags": [
+        "大女主玄幻"
+      ],
+      "title": "杳杳",
+      "author": "栀童",
+      "likes": "798",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名「杳杳」高倍清晰；作者首字在整图可辨为木旁「栀」，但5倍局部下木旁右侧略糊，未达绝对确定，置信度降为 medium，按所见取「栀」。",
+      "source_columns": {
+        "发布时间原样": "12.18",
+        "类型原样": "言情",
+        "标签原样": "大女主玄幻",
+        "书名原样": "杳杳",
+        "作者原样": "栀童",
+        "喜欢原样": "798"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "大女主年代"
+      ],
+      "title": "穷山恶水茶红花",
+      "author": "法海翻起素贞",
+      "likes": "1112",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；类型列印「现实情感」而非「言情」，按所见照录。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "现实情感",
+        "标签原样": "大女主年代",
+        "书名原样": "穷山恶水茶红花",
+        "作者原样": "法海翻起素贞",
+        "喜欢原样": "1112"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover.",
+      "posted_date": "12.17",
+      "tags": [
+        "学霸现代"
+      ],
+      "title": "过期暗恋",
+      "author": "李鱼非鱼",
+      "likes": "286",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰。",
+      "source_columns": {
+        "发布时间原样": "12.17",
+        "类型原样": "言情",
+        "标签原样": "学霸现代",
+        "书名原样": "过期暗恋",
+        "作者原样": "李鱼非鱼",
+        "喜欢原样": "286"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one ranking screenshot (新书榜), not a platform API export. Glyphs were read visually from an upscaled image and local crops; one medium-confidence glyph (行8作者 首字) is disclosed and no uncertain glyph was presented as certain. No text was independently verified against an authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. Rank is a verbatim printed value in normal 1..10 order. The printed 标签 column merges tag and era into one token with no separator and is not split; the 类型 column (言情/现实情感) is preserved verbatim in source_columns. This cover has NO 弹评 column, NO 评论数量 column and NO 评论现状 column, so both danping and comment_status are empty — this reflects a genuinely absent column, not an OCR omission and not fabrication. Likes are plain integers preserved as printed. note_id was unavailable on the refreshed profile DOM and is left empty per the anti-fabrication rule; cover image id is kept as the stable dedup key. Post likes '16' read from the profile card count. Filename carries the -xinshu variant to avoid overwriting yesterday's distinct 开单榜261220 evidence."
+}
