@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-24",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "孩子被丈夫取白月光之名后，她迅速离婚",
+      "category": "精品短篇",
+      "heat_display": "163万热度",
+      "work_url": "https://www.ishugui.com/book/11010532456"
+    },
+    {
+      "rank": 2,
+      "title": "星河潋滟了夜色",
+      "category": "精品短篇",
+      "heat_display": "156万热度",
+      "work_url": "https://www.ishugui.com/book/11010448640"
+    },
+    {
+      "rank": 3,
+      "title": "他亲手摘下了月亮，却又打碎了她",
+      "category": "精品短篇",
+      "heat_display": "147万热度",
+      "work_url": "https://www.ishugui.com/book/11010563902"
+    },
+    {
+      "rank": 4,
+      "title": "看完一千本火葬场，我这个豪门婆婆大义灭亲",
+      "category": "精品短篇",
+      "heat_display": "141万热度",
+      "work_url": "https://www.ishugui.com/book/11010603143"
+    },
+    {
+      "rank": 5,
+      "title": "曾许春朝共白首，而今烟雨各归舟",
+      "category": "精品短篇",
+      "heat_display": "127万热度",
+      "work_url": "https://www.ishugui.com/book/11010601125"
+    },
+    {
+      "rank": 6,
+      "title": "长风不渡旧时雨",
+      "category": "精品短篇",
+      "heat_display": "124万热度",
+      "work_url": "https://www.ishugui.com/book/11010495816"
+    },
+    {
+      "rank": 7,
+      "title": "我学不会挽留，所以他把我的告别当成了撒娇",
+      "category": "精品短篇",
+      "heat_display": "124万热度",
+      "work_url": "https://www.ishugui.com/book/11010589406"
+    },
+    {
+      "rank": 8,
+      "title": "凝血障碍真千金回家后，认亲宴变成了抢救现场",
+      "category": "精品短篇",
+      "heat_display": "123万热度",
+      "work_url": "https://www.ishugui.com/book/11010604508"
+    },
+    {
+      "rank": 9,
+      "title": "我娘是昭阳长公主",
+      "category": "精品短篇",
+      "heat_display": "121万热度",
+      "work_url": "https://www.ishugui.com/book/11010561554"
+    },
+    {
+      "rank": 10,
+      "title": "我们的关系，没有补考",
+      "category": "精品短篇",
+      "heat_display": "118万热度",
+      "work_url": "https://www.ishugui.com/book/11010597449"
+    }
+  ]
+}
