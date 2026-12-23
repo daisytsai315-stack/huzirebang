@@ -1,0 +1,118 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "data_date": "2026-12-23",
+  "observed_at": "2026-12-23T15:40:36+08:00",
+  "source": {
+    "name": "番茄小说趋势分析平台",
+    "authority": "third_party_aggregator",
+    "platform_covered": "番茄小说",
+    "scope": "女频长篇新书榜；不属于番茄短故事榜",
+    "metric_note": "排名和在读数按来源公开页面记录，未与番茄官方逐项核对"
+  },
+  "sections": [
+    {
+      "category": "豪门总裁",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81",
+      "works": [
+        {
+          "rank": 1,
+          "title": "穿成强取豪夺哑巴男主的作精女友",
+          "author": "叶不鸿",
+          "readers_display": "42.8万",
+          "latest_chapter": "番外6：灵魂互换（下）",
+          "status": "连载中",
+          "source_book_id": "7678746037451770905"
+        },
+        {
+          "rank": 2,
+          "title": "拜金假名媛也要被财阀太子强夺吗",
+          "author": "棠泠sally",
+          "readers_display": "36.5万",
+          "latest_chapter": "第126章 严父",
+          "status": "连载中",
+          "source_book_id": "7702043487805393982"
+        },
+        {
+          "rank": 3,
+          "title": "老婆嘛，当然是抢来的更香",
+          "author": "从来不挑食",
+          "readers_display": "32.6万",
+          "latest_chapter": "第 127 章 我害怕让你知道，我其实是一个很卑劣的人",
+          "status": "连载中",
+          "source_book_id": "7690771519219174424"
+        },
+        {
+          "rank": 4,
+          "title": "至死靡婚",
+          "author": "梦笔生花i",
+          "readers_display": "31.3万",
+          "latest_chapter": "第67章 开除林芊芷。",
+          "status": "连载中",
+          "source_book_id": "7705011768887610393"
+        },
+        {
+          "rank": 5,
+          "title": "新婚备孕！阴湿财阀老公是我替身",
+          "author": "君千流",
+          "readers_display": "20.9万",
+          "latest_chapter": "第87章 宗庭礼：我们结婚七年",
+          "status": "连载中",
+          "source_book_id": "7697932150301002776"
+        }
+      ]
+    },
+    {
+      "category": "现言脑洞",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E7%8E%B0%E8%A8%80%E8%84%91%E6%B4%9E",
+      "works": [
+        {
+          "rank": 1,
+          "title": "救救！如何阻止男主黑化！",
+          "author": "小清总",
+          "readers_display": "47.4万",
+          "latest_chapter": "第142章 女孩子埃德温",
+          "status": "连载中",
+          "source_book_id": "7606218183921372185"
+        },
+        {
+          "rank": 2,
+          "title": "心机勾引，抢了财阀男主后被强制",
+          "author": "祝越昭",
+          "readers_display": "43.8万",
+          "latest_chapter": "第100章 别碰。能碰哪儿？",
+          "status": "连载中",
+          "source_book_id": "7705779004388690968"
+        },
+        {
+          "rank": 3,
+          "title": "危！她钓的顶级权贵都是疯批变态",
+          "author": "墨墨是墨爷",
+          "readers_display": "16.4万",
+          "latest_chapter": "第124章 第一位观众",
+          "status": "连载中",
+          "source_book_id": "7702999175805275198"
+        },
+        {
+          "rank": 4,
+          "title": "C级向导？全星际哨兵都不够她治",
+          "author": "可爱滴妹妹",
+          "readers_display": "11.2万",
+          "latest_chapter": "番外 星际番外：小片段",
+          "status": "连载中",
+          "source_book_id": "7660811678094724120"
+        },
+        {
+          "rank": 5,
+          "title": "玄学世界，但唯物主义【刑侦】",
+          "author": "音斩",
+          "readers_display": "9.6万",
+          "latest_chapter": "第135章 兵不血刃的交锋",
+          "status": "连载中",
+          "source_book_id": "7476795511488400409"
+        }
+      ]
+    }
+  ]
+}
