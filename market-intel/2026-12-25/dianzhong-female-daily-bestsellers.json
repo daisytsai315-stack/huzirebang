@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-25",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "花落长阶，故人不知",
+      "category": "精品短篇",
+      "heat_display": "155万热度",
+      "work_url": "https://www.ishugui.com/book/11010605229"
+    },
+    {
+      "rank": 2,
+      "title": "星河潋滟了夜色",
+      "category": "精品短篇",
+      "heat_display": "138万热度",
+      "work_url": "https://www.ishugui.com/book/11010448640"
+    },
+    {
+      "rank": 3,
+      "title": "凝血障碍真千金回家后，认亲宴变成了抢救现场",
+      "category": "精品短篇",
+      "heat_display": "135万热度",
+      "work_url": "https://www.ishugui.com/book/11010604508"
+    },
+    {
+      "rank": 4,
+      "title": "剥皮台前我心死，后来仙魔尊上跪满雪山",
+      "category": "精品短篇",
+      "heat_display": "134万热度",
+      "work_url": "https://www.ishugui.com/book/11010606037"
+    },
+    {
+      "rank": 5,
+      "title": "孩子被丈夫取白月光之名后，她迅速离婚",
+      "category": "精品短篇",
+      "heat_display": "126万热度",
+      "work_url": "https://www.ishugui.com/book/11010532456"
+    },
+    {
+      "rank": 6,
+      "title": "我娘是昭阳长公主",
+      "category": "精品短篇",
+      "heat_display": "126万热度",
+      "work_url": "https://www.ishugui.com/book/11010561554"
+    },
+    {
+      "rank": 7,
+      "title": "夫君为救长姐夺走我的孩子，我假死离京赠他一世别离",
+      "category": "精品短篇",
+      "heat_display": "124万热度",
+      "work_url": "https://www.ishugui.com/book/11010602549"
+    },
+    {
+      "rank": 8,
+      "title": "最没用的囤囤鼠儿媳，误打误撞救了全家",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010556400"
+    },
+    {
+      "rank": 9,
+      "title": "长风不渡旧时雨",
+      "category": "精品短篇",
+      "heat_display": "121万热度",
+      "work_url": "https://www.ishugui.com/book/11010495816"
+    },
+    {
+      "rank": 10,
+      "title": "风停在十八岁，你我再无归期",
+      "category": "精品短篇",
+      "heat_display": "116万热度",
+      "work_url": "https://www.ishugui.com/book/11010522355"
+    }
+  ]
+}
