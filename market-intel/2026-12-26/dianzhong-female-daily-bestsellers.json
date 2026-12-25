@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-26",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "花落长阶，故人不知",
+      "category": "精品短篇",
+      "heat_display": "167万热度",
+      "work_url": "https://www.ishugui.com/book/11010605229"
+    },
+    {
+      "rank": 2,
+      "title": "最没用的囤囤鼠儿媳，误打误撞救了全家",
+      "category": "精品短篇",
+      "heat_display": "162万热度",
+      "work_url": "https://www.ishugui.com/book/11010556400"
+    },
+    {
+      "rank": 3,
+      "title": "如朝露等微光",
+      "category": "精品短篇",
+      "heat_display": "138万热度",
+      "work_url": "https://www.ishugui.com/book/11010475256"
+    },
+    {
+      "rank": 4,
+      "title": "丈夫逼我早产救姐姐，我假死离开，不赴他的余生",
+      "category": "精品短篇",
+      "heat_display": "132万热度",
+      "work_url": "https://www.ishugui.com/book/11010607345"
+    },
+    {
+      "rank": 5,
+      "title": "剥皮台前我心死，后来仙魔尊上跪满雪山",
+      "category": "精品短篇",
+      "heat_display": "127万热度",
+      "work_url": "https://www.ishugui.com/book/11010606037"
+    },
+    {
+      "rank": 6,
+      "title": "风停在十八岁，你我再无归期",
+      "category": "精品短篇",
+      "heat_display": "125万热度",
+      "work_url": "https://www.ishugui.com/book/11010522355"
+    },
+    {
+      "rank": 7,
+      "title": "白昼起笙歌",
+      "category": "精品短篇",
+      "heat_display": "120万热度",
+      "work_url": "https://www.ishugui.com/book/11010456748"
+    },
+    {
+      "rank": 8,
+      "title": "他亲手摘下了月亮，却又打碎了她",
+      "category": "精品短篇",
+      "heat_display": "120万热度",
+      "work_url": "https://www.ishugui.com/book/11010563902"
+    },
+    {
+      "rank": 9,
+      "title": "星河潋滟了夜色",
+      "category": "精品短篇",
+      "heat_display": "120万热度",
+      "work_url": "https://www.ishugui.com/book/11010448640"
+    },
+    {
+      "rank": 10,
+      "title": "海棠落尽，故人不必再等",
+      "category": "精品短篇",
+      "heat_display": "119万热度",
+      "work_url": "https://www.ishugui.com/book/11010597867"
+    }
+  ]
+}
