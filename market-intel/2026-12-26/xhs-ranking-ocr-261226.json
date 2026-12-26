@@ -1,0 +1,295 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-26",
+  "ranking_date": "2026-12-26",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_basis": "On the refreshed profile DOM after reload, every card's data-note-id was empty and a.cover href pointed back to /user/profile/<uid> (not /explore/<note_id>), so a note_id could not be obtained without fabricating it. Per the anti-fabrication rule note_id is left empty and cover_image_id is used as the stable dedup key.",
+    "cover_image_id": "1040g3k03297l8g6jl0105qjefsrkoc003ibmkq8",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612260948/7b078b0452ad24fffc03407465565311/notes_pre_post/1040g3k03297l8g6jl0105qjefsrkoc003ibmkq8!nc_n_webp_mw_1",
+    "note_title": "🐯开单榜261226星期六",
+    "note_title_basis": "Title read verbatim from the refreshed profile list after reload; it carries the largest six-digit date suffix (261226 = today) among all ranking cards. Other visible cards are 🐯新书榜261225星期五 (261225), 🐯开单榜12/25_被高冷室友发现双⭐后 (no 6-digit date suffix), 🐯新书榜261223星期四 (261223), etc. Daily non-ranking posts were excluded.",
+    "note_posted_date_basis": "Title suffix 261226 => 2026-12-26 Asia/Shanghai. Cover signed URL timestamp 202612260948 is the profile refresh time, not necessarily the posting time.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": 3,
+    "post_likes_basis": "Profile card .like-wrapper .count read '3' on the refreshed page after reload.",
+    "dedup_basis": "Repository-wide grep found no cover image id '1040g3k03297l8g6jl0105qjefsrkoc003ibmkq8' and no '开单榜261226' title before generation. market-intel/2026-12-26/ did not exist before generation. note_id was unavailable, so dedup relies on cover_image_id + note_title."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "Browser was not running at task start (chrome.exe count 0). Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension pointing at C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; the bridge auto-recovered (no 'reconnect' clicked). Opened the profile tab and RELOADED before extraction to defeat cache. Login prompt overlay present but the full note list and like counts remained readable. Cover signed URL timestamp 202612260948 confirms live refresh.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with Referer (webp, 640x265) via curl direct (proxy bypassed), upscaled 3x with ffmpeg lanczos to 1920x795, then sliced into column strips at 2x (tags/type/book/days/likes), date column at 3x, and author column plus character-level crops at 4x for 行1-4作者、行4-5书名与作者、行8-10作者.",
+    "ocr_uncertainty_note": "8 of 10 rows high confidence; 2 medium-confidence items disclosed in their ocr_notes: 行4 author '远山不是黛' last char '黛' (代+黑) low source resolution with similar glyphs (e.g. 袋) not fully excluded; 行5 author '叁竹' first char '叁' (厶+大+三) similar to '参' and not fully distinguishable. Additionally row 5 上架 prints '240916' (6-digit anomaly) confirmed digit-by-digit at 3x and transcribed verbatim. No uncertain glyph was presented as certain. Rank order is normal 1..10.",
+    "column_layout_note": "This cover has 8 printed columns in the order 排名/上架/时空-标签/类型/书名/作者/在榜天数/喜欢. It HAS a printed 排名 column in normal 1..10 order (rank_basis=PRINTED_ON_COVER). The second column header is 上架 (not 发布时间/发布), with month.day values for 9 rows and one 6-digit value 240916 in row 5 (read verbatim, anomaly disclosed, not converted). The 时空-标签 column merges era and tag with a printed hyphen '-' (e.g. 现代-追妻大女主, 现代-脑洞) and is kept verbatim as ONE token in tags, NOT split; whether the hyphen is half-width or full-width cannot be distinguished from the image. The 类型 column (言情/双男主/双女主/悬疑) is preserved in each item's source_columns, not merged into tags. The 在榜天数 column (days on list) is printed as integers 8/5/13/4/2/1/6/16/1/1, preserved verbatim in each item's source_columns['在榜天数原样']; it is NOT part of the v1 fixed 8 columns and is therefore not mapped to any of them. The LAST printed column is 喜欢 (likes), printed as plain integers. There is NO 弹评 column, NO 评论数量 column, and NO 评论现状 column. Consequently both danping and comment_status are left empty and this is disclosed here, in parsing.column_semantics_note and in analysis_boundary.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢",
+    "merged_tag_era_column": true,
+    "extra_column_days_on_list": "在榜天数 (not part of v1 fixed schema; stored in each item's source_columns['在榜天数原样'])"
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image",
+    "columns": [
+      "排名",
+      "上架",
+      "时空-标签",
+      "类型",
+      "书名",
+      "作者",
+      "在榜天数",
+      "喜欢"
+    ],
+    "column_semantics_note": "Table header printed: 排名/上架/时空-标签/类型/书名/作者/在榜天数/喜欢 (8 columns). rank is a verbatim printed value in normal 1..10 order. 上架 is a month.day value (e.g. 12.12) for 9 rows, while row 5 prints 240916 as a 6-digit string; all values are stored verbatim in posted_date and source_columns['上架原样'] with no conversion. The 时空-标签 column merges era and tag with a printed hyphen; stored verbatim as a single tags token, NOT split and no separator invented. The 类型 column (言情/双男主/双女主/悬疑) is preserved in source_columns, not merged into tags. The 在榜天数 column is a days-on-list integer, preserved in source_columns['在榜天数原样'] and not mapped into the v1 fixed fields. There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are therefore empty by genuine absence, not by omission. Likes are printed as plain integers and preserved without conversion.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.12",
+      "tags": [
+        "现代-追妻大女主"
+      ],
+      "title": "七日恋歌",
+      "author": "有风",
+      "likes": "4649",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；书名《七日恋歌》第3字「恋」(亦+心) 2倍书名列确认；标签连字符按所见照录，半角/全角不可从图像区分。",
+      "source_columns": {
+        "上架原样": "12.12",
+        "时空-标签原样": "现代-追妻大女主",
+        "类型原样": "言情",
+        "书名原样": "七日恋歌",
+        "作者原样": "有风",
+        "在榜天数原样": "8",
+        "喜欢原样": "4649"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.17",
+      "tags": [
+        "现代-脑洞"
+      ],
+      "title": "重力系老公和病娇儿子",
+      "author": "显愚",
+      "likes": "8142",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "逐字清晰；书名两个「系」照录；作者「显愚」4倍局部确认；标签连字符按所见照录，半角/全角不可从图像区分。",
+      "source_columns": {
+        "上架原样": "12.17",
+        "时空-标签原样": "现代-脑洞",
+        "类型原样": "双男主",
+        "书名原样": "重力系老公和病娇儿子",
+        "作者原样": "显愚",
+        "在榜天数原样": "5",
+        "喜欢原样": "8142"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.12",
+      "tags": [
+        "现代-病娇先虐后甜"
+      ],
+      "title": "星晴",
+      "author": "蒙娜丽",
+      "likes": "6410",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名《星晴》第2字「晴」(日+青) 2倍书名列确认；作者「蒙娜丽」4倍局部确认；标签连字符按所见照录。",
+      "source_columns": {
+        "上架原样": "12.12",
+        "时空-标签原样": "现代-病娇先虐后甜",
+        "类型原样": "双女主",
+        "书名原样": "星晴",
+        "作者原样": "蒙娜丽",
+        "在榜天数原样": "13",
+        "喜欢原样": "6410"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.19",
+      "tags": [
+        "现代-大女主爽文"
+      ],
+      "title": "竹马攻略成功后他却疯了",
+      "author": "远山不是黛",
+      "likes": "20000",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名《竹马攻略成功后他却疯了》3倍局部清晰；作者末字「黛」(代+黑) 4倍局部可见底部四点、最贴近该字，但源分辨率低且与「袋」等形近字难绝断，降级为 medium 并披露，不冒充确定。",
+      "source_columns": {
+        "上架原样": "12.19",
+        "时空-标签原样": "现代-大女主爽文",
+        "类型原样": "言情",
+        "书名原样": "竹马攻略成功后他却疯了",
+        "作者原样": "远山不是黛",
+        "在榜天数原样": "4",
+        "喜欢原样": "20000"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "240916",
+      "tags": [
+        "现代-脑洞"
+      ],
+      "title": "被高冷室友发现秘密后",
+      "author": "叁竹",
+      "likes": "62000",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "上架栏印为6位数字「240916」（与其余月.日格式不同，3倍日期列逐位确认，语义反常照录不改写）；书名《被高冷室友发现秘密后》3倍局部清晰；作者首字取「叁」(厶+大+三)，4倍局部与「参」形近难绝断，降级为 medium 并披露。",
+      "source_columns": {
+        "上架原样": "240916",
+        "时空-标签原样": "现代-脑洞",
+        "类型原样": "双男主",
+        "书名原样": "被高冷室友发现秘密后",
+        "作者原样": "叁竹",
+        "在榜天数原样": "2",
+        "喜欢原样": "62000"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.23",
+      "tags": [
+        "现代-白月光"
+      ],
+      "title": "萤火未眠",
+      "author": "从前慢",
+      "likes": "2660",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名《萤火未眠》首字「萤」(艹+虫) 2倍书名列确认；作者「从前慢」清晰；喜欢2660照录。",
+      "source_columns": {
+        "上架原样": "12.23",
+        "时空-标签原样": "现代-白月光",
+        "类型原样": "言情",
+        "书名原样": "萤火未眠",
+        "作者原样": "从前慢",
+        "在榜天数原样": "1",
+        "喜欢原样": "2660"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.18",
+      "tags": [
+        "现代-脑洞"
+      ],
+      "title": "狐狸报恩，恕不续缘",
+      "author": "姜早早",
+      "likes": "13000",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名中文逗号「，」照录，「恕」(如+心) 确认；作者「姜早早」4倍局部清晰。",
+      "source_columns": {
+        "上架原样": "12.18",
+        "时空-标签原样": "现代-脑洞",
+        "类型原样": "言情",
+        "书名原样": "狐狸报恩，恕不续缘",
+        "作者原样": "姜早早",
+        "在榜天数原样": "6",
+        "喜欢原样": "13000"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.07",
+      "tags": [
+        "现代-大女主"
+      ],
+      "title": "臣服",
+      "author": "提笔话西柚",
+      "likes": "13000",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名《臣服》清晰；作者「提笔话西柚」4倍局部确认末字「柚」(木+由)；在榜天数16照录。",
+      "source_columns": {
+        "上架原样": "12.07",
+        "时空-标签原样": "现代-大女主",
+        "类型原样": "言情",
+        "书名原样": "臣服",
+        "作者原样": "提笔话西柚",
+        "在榜天数原样": "16",
+        "喜欢原样": "13000"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "12.02",
+      "tags": [
+        "现代-甜宠"
+      ],
+      "title": "代餐失格",
+      "author": "跑跑",
+      "likes": "5313",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名《代餐失格》「餐」2倍书名列清晰；作者「跑跑」、喜欢5313照录。",
+      "source_columns": {
+        "上架原样": "12.02",
+        "时空-标签原样": "现代-甜宠",
+        "类型原样": "双男主",
+        "书名原样": "代餐失格",
+        "作者原样": "跑跑",
+        "在榜天数原样": "1",
+        "喜欢原样": "5313"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column on this cover (normal 1..10 order).",
+      "posted_date": "11.30",
+      "tags": [
+        "现代-现实情感"
+      ],
+      "title": "赴青山",
+      "author": "大橘大利",
+      "likes": "3545",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名《赴青山》清晰；作者「大橘大利」4倍局部确认第2字「橘」；类型「悬疑」与「现代-现实情感」按所见照录不改写。",
+      "source_columns": {
+        "上架原样": "11.30",
+        "时空-标签原样": "现代-现实情感",
+        "类型原样": "悬疑",
+        "书名原样": "赴青山",
+        "作者原样": "大橘大利",
+        "在榜天数原样": "1",
+        "喜欢原样": "3545"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one ranking screenshot (开单榜), not a platform API export. Glyphs were read visually from an upscaled image and local crops; two medium-confidence glyphs (行4 '远山不是黛' 末字「黛」, 行5 '叁竹' 首字「叁」) are disclosed and no uncertain glyph was presented as certain. No text was independently verified against an authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. Rank is a verbatim printed value in normal 1..10 order. The printed 时空-标签 column merges era and tag into one token with a hyphen and is not split; the 类型 column (言情/双男主/双女主/悬疑) and the 在榜天数 column are preserved verbatim in source_columns. This cover has NO 弹评 column, NO 评论数量 column and NO 评论现状 column, so both danping and comment_status are empty — this reflects a genuinely absent column, not an OCR omission and not fabrication. Row 5 上架 '240916' is a 6-digit anomaly transcribed verbatim. Likes are plain integers preserved as printed. note_id was unavailable on the refreshed profile DOM and is left empty per the anti-fabrication rule; cover image id is kept as the stable dedup key. Post likes '3' read from the profile card count."
+}
