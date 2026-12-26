@@ -1,0 +1,118 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "data_date": "2026-12-26",
+  "observed_at": "2026-12-26T15:38:55+08:00",
+  "source": {
+    "name": "番茄小说趋势分析平台",
+    "authority": "third_party_aggregator",
+    "platform_covered": "番茄小说",
+    "scope": "女频长篇新书榜；不属于番茄短故事榜",
+    "metric_note": "排名和在读数按来源公开页面记录，未与番茄官方逐项核对"
+  },
+  "sections": [
+    {
+      "category": "豪门总裁",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81",
+      "works": [
+        {
+          "rank": 1,
+          "title": "拜金假名媛也要被财阀太子强夺吗",
+          "author": "棠泠sally",
+          "readers_display": "42.9万",
+          "latest_chapter": "第132章 想起来昨晚怎么非礼我的了吗？",
+          "status": "连载中",
+          "source_book_id": "7702043487805393982"
+        },
+        {
+          "rank": 2,
+          "title": "穿成强取豪夺哑巴男主的作精女友",
+          "author": "叶不鸿",
+          "readers_display": "40.8万",
+          "latest_chapter": "番外6：灵魂互换（下）",
+          "status": "连载中",
+          "source_book_id": "7678746037451770905"
+        },
+        {
+          "rank": 3,
+          "title": "至死靡婚",
+          "author": "梦笔生花i",
+          "readers_display": "36.3万",
+          "latest_chapter": "第74章 老婆把他锁外面了，说出去不得让兄弟们笑话死。",
+          "status": "连载中",
+          "source_book_id": "7705011768887610393"
+        },
+        {
+          "rank": 4,
+          "title": "老婆嘛，当然是抢来的更香",
+          "author": "从来不挑食",
+          "readers_display": "26.5万",
+          "latest_chapter": "第 136 章 嘿嘿嘿嘿~ 这个标题，你们懂撒",
+          "status": "连载中",
+          "source_book_id": "7690771519219174424"
+        },
+        {
+          "rank": 5,
+          "title": "新婚备孕！阴湿财阀老公是我替身",
+          "author": "君千流",
+          "readers_display": "24万",
+          "latest_chapter": "第93章 枝枝太好了",
+          "status": "连载中",
+          "source_book_id": "7697932150301002776"
+        }
+      ]
+    },
+    {
+      "category": "现言脑洞",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E7%8E%B0%E8%A8%80%E8%84%91%E6%B4%9E",
+      "works": [
+        {
+          "rank": 1,
+          "title": "心机勾引，抢了财阀男主后被强制",
+          "author": "祝越昭",
+          "readers_display": "38.7万",
+          "latest_chapter": "第106章 告诉君越，我们是吻过的关系。",
+          "status": "连载中",
+          "source_book_id": "7705779004388690968"
+        },
+        {
+          "rank": 2,
+          "title": "危！她钓的顶级权贵都是疯批变态",
+          "author": "墨墨是墨爷",
+          "readers_display": "16.5万",
+          "latest_chapter": "第131章 觉察香味",
+          "status": "连载中",
+          "source_book_id": "7702999175805275198"
+        },
+        {
+          "rank": 3,
+          "title": "暗里欢，娇媚美人被男主又争又抢",
+          "author": "无花有果",
+          "readers_display": "11.7万",
+          "latest_chapter": "第 76章 抱去浴室",
+          "status": "连载中",
+          "source_book_id": "7694596553666743321"
+        },
+        {
+          "rank": 4,
+          "title": "C级向导？全星际哨兵都不够她治",
+          "author": "可爱滴妹妹",
+          "readers_display": "10.6万",
+          "latest_chapter": "番外 星际番外：小片段",
+          "status": "连载中",
+          "source_book_id": "7660811678094724120"
+        },
+        {
+          "rank": 5,
+          "title": "财阀千金回归：贵族学院白月光",
+          "author": "小梨涡",
+          "readers_display": "10.1万",
+          "latest_chapter": "第069章 ：他没这么禽兽（三更～）",
+          "status": "连载中",
+          "source_book_id": "7712401708676041790"
+        }
+      ]
+    }
+  ]
+}
