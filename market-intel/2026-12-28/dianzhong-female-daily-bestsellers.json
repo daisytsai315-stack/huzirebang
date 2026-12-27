@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-28",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "一窗昏晓送流年",
+      "category": "精品短篇",
+      "heat_display": "142万热度",
+      "work_url": "https://www.ishugui.com/book/11010462901"
+    },
+    {
+      "rank": 2,
+      "title": "花落长阶，故人不知",
+      "category": "精品短篇",
+      "heat_display": "140万热度",
+      "work_url": "https://www.ishugui.com/book/11010605229"
+    },
+    {
+      "rank": 3,
+      "title": "如朝露等微光",
+      "category": "精品短篇",
+      "heat_display": "133万热度",
+      "work_url": "https://www.ishugui.com/book/11010475256"
+    },
+    {
+      "rank": 4,
+      "title": "最没用的囤囤鼠儿媳，误打误撞救了全家",
+      "category": "精品短篇",
+      "heat_display": "125万热度",
+      "work_url": "https://www.ishugui.com/book/11010556400"
+    },
+    {
+      "rank": 5,
+      "title": "我在每一次遗忘里爱你",
+      "category": "精品短篇",
+      "heat_display": "120万热度",
+      "work_url": "https://www.ishugui.com/book/11010605370"
+    },
+    {
+      "rank": 6,
+      "title": "孩子被丈夫取白月光之名后，她迅速离婚",
+      "category": "精品短篇",
+      "heat_display": "118万热度",
+      "work_url": "https://www.ishugui.com/book/11010532456"
+    },
+    {
+      "rank": 7,
+      "title": "等过一庭花开，等过一世人散",
+      "category": "精品短篇",
+      "heat_display": "115万热度",
+      "work_url": "https://www.ishugui.com/book/11010604716"
+    },
+    {
+      "rank": 8,
+      "title": "神明泣血，赐这盛世万里缟素",
+      "category": "精品短篇",
+      "heat_display": "115万热度",
+      "work_url": "https://www.ishugui.com/book/11010606127"
+    },
+    {
+      "rank": 9,
+      "title": "妈妈让我退回红包，我顺手退了这个家",
+      "category": "精品短篇",
+      "heat_display": "113万热度",
+      "work_url": "https://www.ishugui.com/book/11010607228"
+    },
+    {
+      "rank": 10,
+      "title": "闺蜜生下团宠小公主后，六爻卦象她已死多年",
+      "category": "精品短篇",
+      "heat_display": "112万热度",
+      "work_url": "https://www.ishugui.com/book/11010520106"
+    }
+  ]
+}
