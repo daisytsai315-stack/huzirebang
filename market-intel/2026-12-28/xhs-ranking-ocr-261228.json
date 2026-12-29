@@ -1,0 +1,283 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-29",
+  "ranking_date": "2026-12-28",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_availability_note": "On the refreshed profile DOM all section.note-item cards had data-note-id=\"\" and a.cover href pointing back to the profile URL, so note_id is not exposed here. cover_image_id is used as the stable dedup key instead; note_id is left empty rather than guessed.",
+    "cover_image_id": "1040g3k8329arn95a4m105qjefsrkoc00pvsrnu0",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612290926/386c3676c41ed1829ac3d32eddb43f37/notes_pre_post/1040g3k8329arn95a4m105qjefsrkoc00pvsrnu0!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261228星期一",
+    "note_title_basis": "Title read verbatim from the topmost section.note-item a.title span after reload. It carries the largest six-digit date suffix (261228) among ranking cards on the profile. Same-date sibling 开单榜261228星期一 (cover 1040g3k8329a8tdjaks705qjefsrkoc00u3ktfd8, likes 13) has a smaller date-or-equal date and is below this card; per SOP step 3 the topmost card of the maximum date is selected.",
+    "note_posted_date_basis": "Title suffix 261228 => 2026-12-28 Asia/Shanghai. Cover signed URL timestamp 202612290926 is the profile refresh time, not the posting time.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": "13",
+    "post_likes_basis": "Profile card .like-wrapper .count for this note read \"13\" after reload.",
+    "dedup_basis": "Repository-wide grep found neither cover_image_id \"1040g3k8329arn95a4m105qjefsrkoc00pvsrnu0\" nor title \"新书榜261228\" before generation; 2026-12-28 directory contained only dianzhong-female-daily-bestsellers.json (no xhs-ranking-ocr). Last ingested XHS files were for 2026-12-27 (开单榜 and 新书榜)."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "No chrome.exe process at task start (NO_EXTENSION). Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension=C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; bridge auto-recovered without clicking reconnect. Opened the profile tab and executed navigate reload before extraction to defeat cache. Login state effectively valid: full note list and like counts readable, though a login prompt overlay is present.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with curl --noproxy \"*\" and Referer (webp, 640x304), upscaled 3x with ffmpeg lanczos to 1920x912, then sliced into full-height column strips at 2x and ambiguous glyph/row/column crops at 6x-10x (lanczos, plus original-image 10x and SimHei candidate glyph comparison) for verification.",
+    "ocr_uncertainty_note": "8 of 10 rows high confidence; 2 medium-confidence rows disclosed in ocr_notes: 行3 作者「肆年」首字「肆」与「肄」等近形字难完全绝断; 行6 作者「姜小生」首字「姜」与「美」等近形字源图分辨率低。No uncertain glyph was presented as certain.",
+    "column_layout_note": "This cover has 7 printed columns in the order 排名/发布/时空-标签/类型/书名/作者名/喜欢. rank is printed in normal 1..10 order. 发布 is a month.day value (12.23/12.24/12.25/12.26), stored verbatim in posted_date. The 时空-标签 column merges era and tag with a printed hyphen \"-\" (e.g. 现代-白月光, 古代-宫斗宅斗), kept verbatim as ONE tags token and NOT split. The 类型 column (言情 x10) is preserved in each item's source_columns and not merged into tags. The LAST printed column is 喜欢 (plain integers, preserved verbatim). There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column on this cover; v1 fixed fields danping and comment_status are therefore empty by genuine absence, not by omission.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢",
+    "merged_tag_era_column": true
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image (新书榜)",
+    "columns": [
+      "排名",
+      "发布",
+      "时空-标签",
+      "类型",
+      "书名",
+      "作者名",
+      "喜欢"
+    ],
+    "column_semantics_note": "Mapped to v1 fixed header 排名/发表时间/标签题材/书名/作者名/喜欢/弹评/评论现状. 发布→发表时间 (verbatim), 时空-标签→标签题材 (verbatim single token; \"/\" separator unused because no multi-tag cells), 书名/作者名/喜欢 verbatim. 类型 preserved in source_columns[\"类型原样\"]. No 弹评, 评论数量 or 评论现状 column printed, so danping and comment_status are empty for all 10 rows.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.26",
+      "tags": [
+        "现代-白月光"
+      ],
+      "title": "《葡萄成熟时》",
+      "author": "胖胖的娜娜呀",
+      "likes": "1313",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "整行字形清晰；书名「葡萄成熟」「时」与作者「胖胖的娜娜呀」(女+那) 经切列2倍及全图3倍核对无误。",
+      "source_columns": {
+        "发布原样": "12.26",
+        "时空-标签原样": "现代-白月光",
+        "类型原样": "言情",
+        "书名原样": "《葡萄成熟时》",
+        "作者名原样": "胖胖的娜娜呀",
+        "喜欢原样": "1313"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.25",
+      "tags": [
+        "现代-HE"
+      ],
+      "title": "《怎么姐弟俩都是重力系啊》",
+      "author": "六千",
+      "likes": "12000",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「姐弟俩」「重力系啊」与作者「六千」清晰，并与 2026-12-27 新书榜 OCR 中同书同作者一致；喜欢数 12000 照录不换算。",
+      "source_columns": {
+        "发布原样": "12.25",
+        "时空-标签原样": "现代-HE",
+        "类型原样": "言情",
+        "书名原样": "《怎么姐弟俩都是重力系啊》",
+        "作者名原样": "六千",
+        "喜欢原样": "12000"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.25",
+      "tags": [
+        "古代-宫斗宅斗"
+      ],
+      "title": "《春风若有怜花意》",
+      "author": "肆年",
+      "likes": "1136",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名「怜花意」与标签「宫斗宅斗」清晰；作者首字「肆」(镸+聿) 经6倍局部及 SimHei 候选字形对照判为「肆」，但该字源分辨率低、与「肄」等近形字难完全绝断，标 medium（与 2026-12-27 新书榜同作者条目的 medium 披露一致）。",
+      "source_columns": {
+        "发布原样": "12.25",
+        "时空-标签原样": "古代-宫斗宅斗",
+        "类型原样": "言情",
+        "书名原样": "《春风若有怜花意》",
+        "作者名原样": "肆年",
+        "喜欢原样": "1136"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.25",
+      "tags": [
+        "现代-大女主"
+      ],
+      "title": "《柠月若风》",
+      "author": "质数十三",
+      "likes": "1784",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名首字「柠」(木+宁)、作者「质数十三」切列2倍清晰无误。",
+      "source_columns": {
+        "发布原样": "12.25",
+        "时空-标签原样": "现代-大女主",
+        "类型原样": "言情",
+        "书名原样": "《柠月若风》",
+        "作者名原样": "质数十三",
+        "喜欢原样": "1784"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.26",
+      "tags": [
+        "现代-现实情感"
+      ],
+      "title": "《一罐辣椒酱》",
+      "author": "不借光",
+      "likes": "389",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名第2字「罐」(缶+雚) 经原图10倍放大确认笔画结构；作者「不借光」清晰。",
+      "source_columns": {
+        "发布原样": "12.26",
+        "时空-标签原样": "现代-现实情感",
+        "类型原样": "言情",
+        "书名原样": "《一罐辣椒酱》",
+        "作者名原样": "不借光",
+        "喜欢原样": "389"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.24",
+      "tags": [
+        "现代-豪门霸总"
+      ],
+      "title": "《心水沦陷》",
+      "author": "姜小生",
+      "likes": "3294",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名「沦陷」与标签「豪门霸总」清晰，并与 2026-12-27 新书榜同书同作者一致；作者首字「姜」(羊+女) 源图分辨率低，与「美」等近形字难完全绝断，沿用前次 medium 披露。",
+      "source_columns": {
+        "发布原样": "12.24",
+        "时空-标签原样": "现代-豪门霸总",
+        "类型原样": "言情",
+        "书名原样": "《心水沦陷》",
+        "作者名原样": "姜小生",
+        "喜欢原样": "3294"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.26",
+      "tags": [
+        "现代-大女主"
+      ],
+      "title": "《未婚夫的重力系助理》",
+      "author": "勤恳种田",
+      "likes": "1756",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「未婚夫」「重力系助理」与作者「勤恳种田」切列2倍字形清楚。",
+      "source_columns": {
+        "发布原样": "12.26",
+        "时空-标签原样": "现代-大女主",
+        "类型原样": "言情",
+        "书名原样": "《未婚夫的重力系助理》",
+        "作者名原样": "勤恳种田",
+        "喜欢原样": "1756"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.23",
+      "tags": [
+        "现代-白月光"
+      ],
+      "title": "《萤火未眠》",
+      "author": "从前慢",
+      "likes": "3574",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名首字「萤」(艹+虫) 经6倍特写确认，作者「从前慢」清晰；与 2026-12-27 新书榜 OCR 同书同作者一致。",
+      "source_columns": {
+        "发布原样": "12.23",
+        "时空-标签原样": "现代-白月光",
+        "类型原样": "言情",
+        "书名原样": "《萤火未眠》",
+        "作者名原样": "从前慢",
+        "喜欢原样": "3574"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.25",
+      "tags": [
+        "古代-大女主"
+      ],
+      "title": "《妻子是一种感觉》",
+      "author": "心跳控制室",
+      "likes": "4315",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「妻子是一种感觉」与作者「心跳控制室」切列2倍清晰无误。",
+      "source_columns": {
+        "发布原样": "12.25",
+        "时空-标签原样": "古代-大女主",
+        "类型原样": "言情",
+        "书名原样": "《妻子是一种感觉》",
+        "作者名原样": "心跳控制室",
+        "喜欢原样": "4315"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (normal 1..10 order).",
+      "posted_date": "12.24",
+      "tags": [
+        "古代-情感背叛"
+      ],
+      "title": "《待到梨花满》",
+      "author": "溪木",
+      "likes": "3270",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名与作者「溪木」(氵+奚) 经6倍特写确认，并与 2026-12-27 新书榜 OCR 同书同作者一致；标签「情感背叛」照录。",
+      "source_columns": {
+        "发布原样": "12.24",
+        "时空-标签原样": "古代-情感背叛",
+        "类型原样": "言情",
+        "书名原样": "《待到梨花满》",
+        "作者名原样": "溪木",
+        "喜欢原样": "3270"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one 新书榜 ranking screenshot, not a platform API export. Glyphs were read visually from an upscaled image and local crops; 2 medium-confidence glyphs (行3 肆年/肆, 行6 姜小生/姜) are disclosed in ocr_notes and no uncertain glyph was presented as certain. No text was independently verified against an authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. The printed 时空-标签 column merges era and tag into one token with a hyphen and is not split; the 类型 column is preserved verbatim in source_columns. This cover has 7 printed columns ending in 喜欢 and has NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are empty by genuine absence."
+}
