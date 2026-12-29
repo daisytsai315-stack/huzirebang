@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-30",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "第七次被爹娘夺走姻缘后，我换了对父母",
+      "category": "精品短篇",
+      "heat_display": "144万热度",
+      "work_url": "https://www.ishugui.com/book/11010607400"
+    },
+    {
+      "rank": 2,
+      "title": "他装脸盲爱我双胞胎姐姐，我成全他们与往事作别",
+      "category": "精品短篇",
+      "heat_display": "138万热度",
+      "work_url": "https://www.ishugui.com/book/11010606522"
+    },
+    {
+      "rank": 3,
+      "title": "等过一庭花开，等过一世人散",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010604716"
+    },
+    {
+      "rank": 4,
+      "title": "一盏灯等夜归人",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010476999"
+    },
+    {
+      "rank": 5,
+      "title": "许愿柳许他健全，可我忘了说保质期",
+      "category": "精品短篇",
+      "heat_display": "114万热度",
+      "work_url": "https://www.ishugui.com/book/11010608162"
+    },
+    {
+      "rank": 6,
+      "title": "他许海棠春，我辞旧日恩",
+      "category": "精品短篇",
+      "heat_display": "108万热度",
+      "work_url": "https://www.ishugui.com/book/11010604592"
+    },
+    {
+      "rank": 7,
+      "title": "一寸骄阳，半生潮汐",
+      "category": "精品短篇",
+      "heat_display": "107万热度",
+      "work_url": "https://www.ishugui.com/book/11010609612"
+    },
+    {
+      "rank": 8,
+      "title": "王府覆灭在即，废物儿媳一句话让三百杀手跪地",
+      "category": "精品短篇",
+      "heat_display": "106万热度",
+      "work_url": "https://www.ishugui.com/book/11010561415"
+    },
+    {
+      "rank": 9,
+      "title": "最没用的囤囤鼠儿媳，误打误撞救了全家",
+      "category": "精品短篇",
+      "heat_display": "104万热度",
+      "work_url": "https://www.ishugui.com/book/11010556400"
+    },
+    {
+      "rank": 10,
+      "title": "星河潋滟了夜色",
+      "category": "精品短篇",
+      "heat_display": "102万热度",
+      "work_url": "https://www.ishugui.com/book/11010448640"
+    }
+  ]
+}
