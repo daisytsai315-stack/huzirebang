@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2026-12-31",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "一寸骄阳，半生潮汐",
+      "category": "精品短篇",
+      "heat_display": "174万热度",
+      "work_url": "https://www.ishugui.com/book/11010609612"
+    },
+    {
+      "rank": 2,
+      "title": "第七次被爹娘夺走姻缘后，我换了对父母",
+      "category": "精品短篇",
+      "heat_display": "158万热度",
+      "work_url": "https://www.ishugui.com/book/11010607400"
+    },
+    {
+      "rank": 3,
+      "title": "一盏灯等夜归人",
+      "category": "精品短篇",
+      "heat_display": "156万热度",
+      "work_url": "https://www.ishugui.com/book/11010476999"
+    },
+    {
+      "rank": 4,
+      "title": "他装脸盲爱我双胞胎姐姐，我成全他们与往事作别",
+      "category": "精品短篇",
+      "heat_display": "135万热度",
+      "work_url": "https://www.ishugui.com/book/11010606522"
+    },
+    {
+      "rank": 5,
+      "title": "被骂饿死鬼后，我真的饿死在了团年饭前",
+      "category": "精品短篇",
+      "heat_display": "130万热度",
+      "work_url": "https://www.ishugui.com/book/11010610615"
+    },
+    {
+      "rank": 6,
+      "title": "爱已停飞，票不改签",
+      "category": "精品短篇",
+      "heat_display": "126万热度",
+      "work_url": "https://www.ishugui.com/book/11010610592"
+    },
+    {
+      "rank": 7,
+      "title": "王府覆灭在即，废物儿媳一句话让三百杀手跪地",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010561415"
+    },
+    {
+      "rank": 8,
+      "title": "狐族二十九，我不再求讨封",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010569852"
+    },
+    {
+      "rank": 9,
+      "title": "孔雀小姐低了头，他却输了余生",
+      "category": "精品短篇",
+      "heat_display": "120万热度",
+      "work_url": "https://www.ishugui.com/book/11010608525"
+    },
+    {
+      "rank": 10,
+      "title": "他许海棠春，我辞旧日恩",
+      "category": "精品短篇",
+      "heat_display": "119万热度",
+      "work_url": "https://www.ishugui.com/book/11010604592"
+    }
+  ]
+}
