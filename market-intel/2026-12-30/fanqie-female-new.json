@@ -1,0 +1,118 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "data_date": "2026-12-30",
+  "observed_at": "2026-12-30T16:20:23+08:00",
+  "source": {
+    "name": "番茄小说趋势分析平台",
+    "authority": "third_party_aggregator",
+    "platform_covered": "番茄小说",
+    "scope": "女频长篇新书榜；不属于番茄短故事榜",
+    "metric_note": "排名和在读数按来源公开页面记录，未与番茄官方逐项核对"
+  },
+  "sections": [
+    {
+      "category": "豪门总裁",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81",
+      "works": [
+        {
+          "rank": 1,
+          "title": "拜金假名媛也要被财阀太子强夺吗",
+          "author": "棠泠sally",
+          "readers_display": "47.7万",
+          "latest_chapter": "第140章 一眼万年",
+          "status": "连载中",
+          "source_book_id": "7702043487805393982"
+        },
+        {
+          "rank": 2,
+          "title": "至死靡婚",
+          "author": "梦笔生花i",
+          "readers_display": "37.6万",
+          "latest_chapter": "第84章 “你终于愿意喜欢我了。这一刻，我等了四年。”",
+          "status": "连载中",
+          "source_book_id": "7705011768887610393"
+        },
+        {
+          "rank": 3,
+          "title": "穿成强取豪夺哑巴男主的作精女友",
+          "author": "叶不鸿",
+          "readers_display": "36.6万",
+          "latest_chapter": "番外6：灵魂互换（下）",
+          "status": "连载中",
+          "source_book_id": "7678746037451770905"
+        },
+        {
+          "rank": 4,
+          "title": "认错干爹，被变态财阀带回家",
+          "author": "山魅",
+          "readers_display": "27.8万",
+          "latest_chapter": "第78章 金主的需求",
+          "status": "连载中",
+          "source_book_id": "7712407735286909976"
+        },
+        {
+          "rank": 5,
+          "title": "庄总打钱！捧丑小鸭前女友变顶流",
+          "author": "尧小尧",
+          "readers_display": "26.3万",
+          "latest_chapter": "第95章 迟·好兄弟上线，庄·好兄弟下线",
+          "status": "连载中",
+          "source_book_id": "7700142776914021401"
+        }
+      ]
+    },
+    {
+      "category": "现言脑洞",
+      "ranking": "女频新书榜",
+      "source_url": "https://www.fanqiehub.com/ranking?platform=%E5%A5%B3%E9%A2%91&board_type=%E6%96%B0%E4%B9%A6%E6%A6%9C&category=%E7%8E%B0%E8%A8%80%E8%84%91%E6%B4%9E",
+      "works": [
+        {
+          "rank": 1,
+          "title": "暗里欢，娇媚美人被男主又争又抢",
+          "author": "无花有果",
+          "readers_display": "18.3万",
+          "latest_chapter": "第81 章 那个女人是谁？",
+          "status": "连载中",
+          "source_book_id": "7694596553666743321"
+        },
+        {
+          "rank": 2,
+          "title": "财阀千金回归：贵族学院白月光",
+          "author": "小梨涡",
+          "readers_display": "17.6万",
+          "latest_chapter": "第077章 ：糯糯你对我最好",
+          "status": "连载中",
+          "source_book_id": "7712401708676041790"
+        },
+        {
+          "rank": 3,
+          "title": "穿书贵族学院女配，太子爷他纯爱",
+          "author": "有枝南",
+          "readers_display": "14万",
+          "latest_chapter": "第72章 复试名单",
+          "status": "连载中",
+          "source_book_id": "7693950473958607934"
+        },
+        {
+          "rank": 4,
+          "title": "别抢！她雕刻的小动物真不能赐福",
+          "author": "来米啦",
+          "readers_display": "10.8万",
+          "latest_chapter": "第142章 圣女公爵竟然长这样……",
+          "status": "连载中",
+          "source_book_id": "7601859066977061912"
+        },
+        {
+          "rank": 5,
+          "title": "伪装财阀千金，豪门家主抢着打钱",
+          "author": "干锅肥肠c",
+          "readers_display": "9.2万",
+          "latest_chapter": "第113章 修罗场家长版（加更7.5）",
+          "status": "连载中",
+          "source_book_id": "7700206746014338110"
+        }
+      ]
+    }
+  ]
+}
