@@ -1,0 +1,294 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2026-12-31",
+  "ranking_date": "2026-12-30",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_availability_note": "On the refreshed profile DOM all section.note-item cards had data-note-id=\"\" and a.cover href pointing back to the profile URL, so note_id is not exposed here. cover_image_id is used as the stable dedup key instead; note_id is left empty rather than guessed.",
+    "cover_image_id": "1040g3k0329dg39baks105qjefsrkoc000pjtolo",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202612310911/fdb4e70ea2da2c1bd313087c11bf670c/notes_pre_post/1040g3k0329dg39baks105qjefsrkoc000pjtolo!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261230星期三",
+    "note_title_basis": "Title read verbatim from the topmost section.note-item a.title span after reload. It carries the largest six-digit date suffix (261230) among ranking cards on the profile. Same-date sibling 开单榜261230星期三 (cover 1040g3k0329cu7uai4s005qjefsrkoc00n5su910, likes 11) is below this card; per SOP step 3 the topmost card of the maximum date is selected as the latest published.",
+    "note_posted_date_basis": "Title suffix 261230 => 2026-12-30 Asia/Shanghai. Cover signed URL timestamp 202612310911 is the profile refresh time, not the posting time.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": "9",
+    "post_likes_basis": "Profile card .like-wrapper .count for this note read \"9\" after reload.",
+    "dedup_basis": "Repository-wide grep found neither cover_image_id \"1040g3k0329dg39baks105qjefsrkoc000pjtolo\" nor any 261230 XHS ranking file before generation; market-intel/2026-12-30 contained only dianzhong-female-daily-bestsellers.json (no xhs-ranking-ocr). Last ingested XHS file was 2026-12-29 新书榜."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "No chrome.exe process at task start (NO_EXTENSION). Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension=C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; bridge auto-recovered without clicking reconnect. Opened the profile tab and executed navigate reload before extraction to defeat cache. Login state effectively valid: full note list and like counts readable.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with curl --noproxy \"*\" and Referer (webp, 640x304), upscaled 3x with ffmpeg lanczos to 1920x912, then sliced into column strips at 2x, per-row title/author/rank strips at 3x, single-glyph crops at 12x (lanczos and nearest-neighbour), SimHei candidate glyph comparison and cross-check against the 2026-12-29 cover for recurring books/authors.",
+    "ocr_uncertainty_note": "8 of 10 rows high confidence; 2 medium-confidence rows disclosed in ocr_notes: 行2 书名第2字「霁」与「雾/雯/霏/霄」等雨字头近形字难完全绝断; 行6 书名前两字「焰/熠」按右下臼形取「焰」并与 2026-12-29 同书同作者 OCR 对照一致，但字形相近仍降级。No uncertain glyph was presented as certain.",
+    "column_layout_note": "This cover has 7 printed columns in the order 排名/发布/时空-标签/类型/书名/作者名/喜欢. The printed 排名 column is 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2) and is transcribed verbatim without renumbering. 发布 is a month.day value (12.26/12.27/12.28), stored verbatim in posted_date. The 时空-标签 column merges era and tag with a printed hyphen \"-\" (e.g. 玄幻-脑洞, 现代-白月光), kept verbatim as ONE tags token and NOT split. The 类型 column (言情 x10) is preserved in each item's source_columns and not merged into tags. The LAST printed column is 喜欢 (plain integers, preserved verbatim). There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column on this cover; v1 fixed fields danping and comment_status are therefore empty by genuine absence, not by omission.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢",
+    "merged_tag_era_column": true,
+    "printed_rank_anomaly": "Row 2 rank printed as 1 (sequence 1,1,3,4,5,6,7,8,9,10); transcribed verbatim."
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image (新书榜)",
+    "columns": [
+      "排名",
+      "发布",
+      "时空-标签",
+      "类型",
+      "书名",
+      "作者名",
+      "喜欢"
+    ],
+    "column_semantics_note": "Mapped to v1 fixed header 排名/发表时间/标签题材/书名/作者名/喜欢/弹评/评论现状. 排名→rank (verbatim including the repeated 1), 发布→发表时间 (verbatim), 时空-标签→标签题材 (verbatim single token; \"/\" separator unused because no multi-tag cells), 书名/作者名/喜欢 verbatim. 类型 preserved in source_columns[\"类型原样\"]. No 弹评, 评论数量 or 评论现状 column printed, so danping and comment_status are empty for all 10 rows.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.28",
+      "tags": [
+        "玄幻-脑洞"
+      ],
+      "title": "《细雨入剑阁》",
+      "author": "晚川",
+      "likes": "6250",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "整行字形清晰；书名「细雨入剑阁」3倍行局部与5倍书名局部逐字确认（第3字为「入」、第5字为「阁」），作者「晚川」、喜欢 6250 已核对。",
+      "source_columns": {
+        "排名原样": "1",
+        "发布原样": "12.28",
+        "时空-标签原样": "玄幻-脑洞",
+        "类型原样": "言情",
+        "书名原样": "《细雨入剑阁》",
+        "作者名原样": "晚川",
+        "喜欢原样": "6250"
+      }
+    },
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.27",
+      "tags": [
+        "现代-白月光"
+      ],
+      "title": "《雪霁花开》",
+      "author": "南方的油茶",
+      "likes": "1276",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "排名第2行印刷数字确为「1」（非「2」），按所见照录不改；书名第2字为雨字头，经12倍单字特写及 SimHei 候选字形（霁/霏/雯/雾/霄）对照按笔画取「霁」，与近形字仍难完全绝断，降级 medium；与 2026-12-29 新书榜同书同作者 OCR 一致。",
+      "source_columns": {
+        "排名原样": "1",
+        "发布原样": "12.27",
+        "时空-标签原样": "现代-白月光",
+        "类型原样": "言情",
+        "书名原样": "《雪霁花开》",
+        "作者名原样": "南方的油茶",
+        "喜欢原样": "1276"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.27",
+      "tags": [
+        "现代-大女主"
+      ],
+      "title": "《兰因絮果》",
+      "author": "暮色垂云",
+      "likes": "385",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名第3字12倍单字特写确认为「絮」（上「如」下「系」），作者「暮色垂云」与喜欢 385 清晰，并与 2026-12-29 新书榜同书同作者 OCR 一致。",
+      "source_columns": {
+        "排名原样": "3",
+        "发布原样": "12.27",
+        "时空-标签原样": "现代-大女主",
+        "类型原样": "言情",
+        "书名原样": "《兰因絮果》",
+        "作者名原样": "暮色垂云",
+        "喜欢原样": "385"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.27",
+      "tags": [
+        "现代-豪门霸总"
+      ],
+      "title": "《当回避型遇上高需求恋人》",
+      "author": "南渔",
+      "likes": "2188",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「当回避型遇上高需求恋人」3倍行局部清晰；作者「南渔」经3倍单字局部确认第2字为三点水「渔」，喜欢 2188 已核对。",
+      "source_columns": {
+        "排名原样": "4",
+        "发布原样": "12.27",
+        "时空-标签原样": "现代-豪门霸总",
+        "类型原样": "言情",
+        "书名原样": "《当回避型遇上高需求恋人》",
+        "作者名原样": "南渔",
+        "喜欢原样": "2188"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.28",
+      "tags": [
+        "现代-现实情感"
+      ],
+      "title": "《窝囊的我被系统绑定后》",
+      "author": "暴躁白羊",
+      "likes": "4274",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名首两字「窝囊」5倍局部确认，作者「暴躁白羊」（躁=足+喿）清晰，喜欢 4274 已核对。",
+      "source_columns": {
+        "排名原样": "5",
+        "发布原样": "12.28",
+        "时空-标签原样": "现代-现实情感",
+        "类型原样": "言情",
+        "书名原样": "《窝囊的我被系统绑定后》",
+        "作者名原样": "暴躁白羊",
+        "喜欢原样": "4274"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.26",
+      "tags": [
+        "现代-大女主"
+      ],
+      "title": "《焰焰光辉》",
+      "author": "周周有雨",
+      "likes": "1419",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名前两字经12倍单字特写及与 2026-12-29 新书榜同书同作者（周周有雨）封面并排对照，右下呈带两横的「臼」形，据此取「焰」而非「熠」，但「焰/熠」字形相近，降级 medium；与 2026-12-29 OCR 结论一致，照录不改。",
+      "source_columns": {
+        "排名原样": "6",
+        "发布原样": "12.26",
+        "时空-标签原样": "现代-大女主",
+        "类型原样": "言情",
+        "书名原样": "《焰焰光辉》",
+        "作者名原样": "周周有雨",
+        "喜欢原样": "1419"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.27",
+      "tags": [
+        "古代-脑洞"
+      ],
+      "title": "《公主她每天都想当皇太女》",
+      "author": "白团芝麻圆",
+      "likes": "1468",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名末尾「皇太女」与作者「白团芝麻圆」清晰，并与 2026-12-29 新书榜同书同作者 OCR 一致；喜欢 1468 已核对。",
+      "source_columns": {
+        "排名原样": "7",
+        "发布原样": "12.27",
+        "时空-标签原样": "古代-脑洞",
+        "类型原样": "言情",
+        "书名原样": "《公主她每天都想当皇太女》",
+        "作者名原样": "白团芝麻圆",
+        "喜欢原样": "1468"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.28",
+      "tags": [
+        "游戏-大女主"
+      ],
+      "title": "《花瓶NPC她是神级玩家》",
+      "author": "薄荷白桃",
+      "likes": "366",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名含大写字母「NPC」按所见照录，作者「薄荷白桃」与喜欢 366 清晰。",
+      "source_columns": {
+        "排名原样": "8",
+        "发布原样": "12.28",
+        "时空-标签原样": "游戏-大女主",
+        "类型原样": "言情",
+        "书名原样": "《花瓶NPC她是神级玩家》",
+        "作者名原样": "薄荷白桃",
+        "喜欢原样": "366"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.26",
+      "tags": [
+        "现代-现实情感"
+      ],
+      "title": "《一罐辣椒酱》",
+      "author": "不借光",
+      "likes": "546",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「一罐辣椒酱」、作者「不借光」与喜欢 546 逐字清晰。",
+      "source_columns": {
+        "排名原样": "9",
+        "发布原样": "12.26",
+        "时空-标签原样": "现代-现实情感",
+        "类型原样": "言情",
+        "书名原样": "《一罐辣椒酱》",
+        "作者名原样": "不借光",
+        "喜欢原样": "546"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column. NOTE: the cover prints 1,1,3,4,5,6,7,8,9,10 (row 2 repeats 1 instead of 2); not corrected, not renumbered.",
+      "posted_date": "12.28",
+      "tags": [
+        "古代-脑洞"
+      ],
+      "title": "《沈流萤》",
+      "author": "维意所思",
+      "likes": "1234",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名末字经12倍单字特写为草字头下「虫」即「萤」（非「莹」）；作者首字5倍局部为绞丝旁「维」，「维意所思」照录不改；喜欢 1234 已核对。",
+      "source_columns": {
+        "排名原样": "10",
+        "发布原样": "12.28",
+        "时空-标签原样": "古代-脑洞",
+        "类型原样": "言情",
+        "书名原样": "《沈流萤》",
+        "作者名原样": "维意所思",
+        "喜欢原样": "1234"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one 新书榜 ranking screenshot, not a platform API export. Glyphs were read visually from an upscaled image and local crops; 2 medium-confidence glyphs (行2 霁, 行6 焰) are disclosed in ocr_notes and no uncertain glyph was presented as certain. The printed rank sequence contains a repeated 1 at row 2 and is transcribed verbatim without correction. No text was independently verified against an authoritative source. Only ranking metadata is stored; no work text, excerpt, or plot is included. The printed 时空-标签 column merges era and tag into one token with a hyphen and is not split; the 类型 column is preserved verbatim in source_columns. This cover has 7 printed columns ending in 喜欢 and has NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are empty by genuine absence."
+}
