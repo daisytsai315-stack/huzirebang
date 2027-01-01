@@ -1,0 +1,293 @@
+{
+  "schema_version": "xhs-ranking-ocr/v1",
+  "collection_date": "2027-01-01",
+  "ranking_date": "2026-12-31",
+  "source": {
+    "source_platform": "xiaohongshu",
+    "account": "绿酱(过稿就改名)",
+    "account_user_id": "6a6e7f370000000013003000",
+    "note_id": "",
+    "note_id_availability": "UNAVAILABLE_ON_PROFILE_DOM",
+    "note_id_availability_note": "On the refreshed profile DOM all section.note-item cards had data-note-id=\"\" and a.cover href pointing back to the profile URL, so note_id is not exposed here. cover_image_id is used as the stable dedup key instead; note_id is left empty rather than guessed.",
+    "cover_image_id": "1040g3k8329ep5ggb50805qjefsrkoc001jj1s5o",
+    "cover_image_url_signed": "https://sns-webpic-qc.xhscdn.com/202701011033/a762adbd8179302e9d34b0e888d631eb/notes_pre_post/1040g3k8329ep5ggb50805qjefsrkoc001jj1s5o!nc_n_webp_mw_1",
+    "note_title": "🐯新书榜261231星期四",
+    "note_title_basis": "Title read verbatim from the topmost ranking section.note-item a.title span after reload. It carries the largest six-digit date suffix (261231) among ranking cards on the profile. Same-date sibling \"开单榜261231 \" (cover 1040g3k8329e3vv7tl00g5qjefsrkoc00otu0oe0, likes 8) sits below this card; per SOP step 3 the topmost card of the maximum date is selected as the latest published.",
+    "note_posted_date_basis": "Title suffix 261231 => 2026-12-31 Asia/Shanghai. Cover signed URL timestamp 202701011033 is the profile refresh time, not the posting time.",
+    "source_url": "https://www.xiaohongshu.com/user/profile/6a6e7f370000000013003000",
+    "source_url_basis": "Profile page used for collection; per-note xsec_token stripped from the public export.",
+    "post_likes": "12",
+    "post_likes_basis": "Profile card .like-wrapper .count for this note read \"12\" after reload.",
+    "dedup_basis": "Repository-wide grep found neither cover_image_id \"1040g3k8329ep5ggb50805qjefsrkoc001jj1s5o\" nor any 261231 XHS ranking file before generation; market-intel/2026-12-31 contained only dianzhong-female-daily-bestsellers.json (no xhs-ranking-ocr). Last ingested XHS file was 2026-12-30 新书榜."
+  },
+  "evidence_scope": "COVER_IMAGE_OCR",
+  "capture_method": {
+    "page_access": "AUTHENTICATED_BROWSER_SESSION",
+    "readback": "No chrome.exe process at task start (NO_EXTENSION). Launched D:/Program Files (x86)/RunningCheeseChrome/App/chrome.exe with --load-extension=C:/Users/Admin/AppData/Roaming/npm/node_modules/huashu-chrome/extension; bridge auto-recovered without clicking reconnect. Opened a profile tab and executed navigate reload before extraction to defeat cache. Login state effectively valid: full note list and like counts readable.",
+    "ocr_method": "MULTIMODAL_VISION_READBACK",
+    "ocr_preprocessing": "Cover downloaded with curl --noproxy \"*\" and Referer (webp, 640x304), upscaled 3x with ffmpeg lanczos to 1920x912, then sliced into column strips at 2x, single-glyph crops at 6x (lanczos and nearest-neighbour), SimHei candidate-glyph visual comparison and pixel-template scoring, plus external title cross-check for three recurring works.",
+    "ocr_uncertainty_note": "7 of 10 rows high confidence; 3 medium-confidence rows disclosed in ocr_notes: 行1 作者「鸠森」首字 鸠/鸩 难绝断; 行2 作者「肆年」首字 肆/肄/津 难绝断; 行8 作者「这河狸吗」第3字 狸/理 形近且语义反常照录. No uncertain glyph was presented as certain.",
+    "column_layout_note": "This cover has 7 printed columns in the order 排名/发布/时空-标签/类型/书名/作者名/喜欢. Printed rank sequence is normal 1..10. 发布 is a month.day value (12.28/12.29), stored verbatim in posted_date. The 时空-标签 column merges era and tag with a printed hyphen \"-\" (e.g. 古代-追妻HE, 现代-现实情感), kept verbatim as ONE tags token and NOT split. The 类型 column (言情 x10) is preserved in each item's source_columns and not merged into tags. The LAST printed column is 喜欢 (plain integers, preserved verbatim). There is NO 弹评 column, NO 评论数量 column and NO 评论现状 column on this cover; v1 fixed fields danping and comment_status are therefore empty by genuine absence, not by omission.",
+    "danping_column_absent": true,
+    "comment_status_column_absent": true,
+    "last_column_printed_as": "喜欢",
+    "merged_tag_era_column": true
+  },
+  "parsing": {
+    "ranking_scope": "10 rows from a single cover image (新书榜)",
+    "columns": [
+      "排名",
+      "发布",
+      "时空-标签",
+      "类型",
+      "书名",
+      "作者名",
+      "喜欢"
+    ],
+    "column_semantics_note": "Mapped to v1 fixed header 排名/发表时间/标签题材/书名/作者名/喜欢/弹评/评论现状. 排名→rank (verbatim), 发布→发表时间 (verbatim), 时空-标签→标签题材 (verbatim single token; \"/\" separator unused because no multi-tag cells), 书名/作者名/喜欢 verbatim. 类型 preserved in source_columns[\"类型原样\"]. No 弹评, 评论数量 or 评论现状 column printed, so danping and comment_status are empty for all 10 rows.",
+    "parse_status": "SUCCESS"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "古代-追妻HE"
+      ],
+      "title": "《坏夫君以旧换新啦》",
+      "author": "鸠森",
+      "likes": "22000",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名末字「啦」经小字特写与候选字形（啦/啵/咯/哪）对照，并与外部榜单同名书名《坏夫君以旧换新啦》交叉确认；作者首字经6倍局部及 SimHei 候选字形对照按笔画取「鸠」（九+鸟），与「鸩」（冘+鸟）形近难完全绝断，降级 medium；喜欢 22000 已核对。",
+      "source_columns": {
+        "排名原样": "1",
+        "发布原样": "12.29",
+        "时空-标签原样": "古代-追妻HE",
+        "类型原样": "言情",
+        "书名原样": "《坏夫君以旧换新啦》",
+        "作者名原样": "鸠森",
+        "喜欢原样": "22000"
+      }
+    },
+    {
+      "rank": "2",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "古代-脑洞"
+      ],
+      "title": "《当时明月在》",
+      "author": "肆年",
+      "likes": "1947",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名「当时明月在」与喜欢 1947 清晰；作者首字6倍局部按左「镸」右「聿」取「肆」，与「肄/津」等形近字难完全绝断，与历史榜单中同作者「肆年」OCR 结论一致，降级 medium。",
+      "source_columns": {
+        "排名原样": "2",
+        "发布原样": "12.29",
+        "时空-标签原样": "古代-脑洞",
+        "类型原样": "言情",
+        "书名原样": "《当时明月在》",
+        "作者名原样": "肆年",
+        "喜欢原样": "1947"
+      }
+    },
+    {
+      "rank": "3",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.28",
+      "tags": [
+        "玄幻-脑洞"
+      ],
+      "title": "《细雨入剑阁》",
+      "author": "晚川",
+      "likes": "7172",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "整行清晰；书名「细雨入剑阁」逐字确认（第3字「入」、第5字「阁」），作者「晚川」、喜欢 7172 已核对，并与外部榜单同名书名交叉一致。",
+      "source_columns": {
+        "排名原样": "3",
+        "发布原样": "12.28",
+        "时空-标签原样": "玄幻-脑洞",
+        "类型原样": "言情",
+        "书名原样": "《细雨入剑阁》",
+        "作者名原样": "晚川",
+        "喜欢原样": "7172"
+      }
+    },
+    {
+      "rank": "4",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "现代-现实情感"
+      ],
+      "title": "《此去必经年》",
+      "author": "纯夜",
+      "likes": "2830",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "整行字形清晰；书名「此去必经年」、作者「纯夜」、喜欢 2830 逐字核对。",
+      "source_columns": {
+        "排名原样": "4",
+        "发布原样": "12.29",
+        "时空-标签原样": "现代-现实情感",
+        "类型原样": "言情",
+        "书名原样": "《此去必经年》",
+        "作者名原样": "纯夜",
+        "喜欢原样": "2830"
+      }
+    },
+    {
+      "rank": "5",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "古代-青梅竹马"
+      ],
+      "title": "《春花满楼》",
+      "author": "不思而来",
+      "likes": "3670",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「春花满楼」、作者「不思而来」（非「不期而来」）与喜欢 3670 在列局部清晰可辨。",
+      "source_columns": {
+        "排名原样": "5",
+        "发布原样": "12.29",
+        "时空-标签原样": "古代-青梅竹马",
+        "类型原样": "言情",
+        "书名原样": "《春花满楼》",
+        "作者名原样": "不思而来",
+        "喜欢原样": "3670"
+      }
+    },
+    {
+      "rank": "6",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "现代-反套路"
+      ],
+      "title": "《钓系男友在线营业》",
+      "author": "反季晴天",
+      "likes": "1141",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名首字经6倍局部与候选字形（钓/钩）对照取「钓」（右为「勺」），「钓系男友」为常见设定词；作者「反季晴天」、喜欢 1141 清晰。",
+      "source_columns": {
+        "排名原样": "6",
+        "发布原样": "12.29",
+        "时空-标签原样": "现代-反套路",
+        "类型原样": "言情",
+        "书名原样": "《钓系男友在线营业》",
+        "作者名原样": "反季晴天",
+        "喜欢原样": "1141"
+      }
+    },
+    {
+      "rank": "7",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "现代-女性成长"
+      ],
+      "title": "《和他分手后》",
+      "author": "kukukajiji",
+      "likes": "977",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "作者为小写拉丁字母「kukukajiji」逐字符照录；书名「和他分手后」与喜欢 977 清晰。",
+      "source_columns": {
+        "排名原样": "7",
+        "发布原样": "12.29",
+        "时空-标签原样": "现代-女性成长",
+        "类型原样": "言情",
+        "书名原样": "《和他分手后》",
+        "作者名原样": "kukukajiji",
+        "喜欢原样": "977"
+      }
+    },
+    {
+      "rank": "8",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "现代-脑洞"
+      ],
+      "title": "《简玉》",
+      "author": "这河狸吗",
+      "likes": "2863",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "medium",
+      "ocr_notes": "书名首字经6倍局部与候选字形（简/筒/剪）对照取「简」（竹字头下「间」）；作者第3字经6倍局部及候选字形（狸/理/俚/鲤）按左「犭」右「里」取「狸」，语义反常照录不改，与「理」形近仍降级 medium；喜欢 2863 已核对。",
+      "source_columns": {
+        "排名原样": "8",
+        "发布原样": "12.29",
+        "时空-标签原样": "现代-脑洞",
+        "类型原样": "言情",
+        "书名原样": "《简玉》",
+        "作者名原样": "这河狸吗",
+        "喜欢原样": "2863"
+      }
+    },
+    {
+      "rank": "9",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.29",
+      "tags": [
+        "现代-大女主"
+      ],
+      "title": "《爱过无痕》",
+      "author": "可甜可盐的妖妖灵",
+      "likes": "123",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「爱过无痕」、作者「可甜可盐的妖妖灵」与喜欢 123 逐字清晰。",
+      "source_columns": {
+        "排名原样": "9",
+        "发布原样": "12.29",
+        "时空-标签原样": "现代-大女主",
+        "类型原样": "言情",
+        "书名原样": "《爱过无痕》",
+        "作者名原样": "可甜可盐的妖妖灵",
+        "喜欢原样": "123"
+      }
+    },
+    {
+      "rank": "10",
+      "rank_basis": "PRINTED_ON_COVER: rank digit read verbatim from the printed 排名 column (1..10 in normal order).",
+      "posted_date": "12.28",
+      "tags": [
+        "现代-现实情感"
+      ],
+      "title": "《窝囊的我被系统绑定后》",
+      "author": "暴躁白羊",
+      "likes": "5898",
+      "danping": "",
+      "comment_status": "",
+      "ocr_confidence": "high",
+      "ocr_notes": "书名「窝囊的我被系统绑定后」与外部榜单同名书名交叉一致；作者前两字经6倍局部取「暴躁」（躁=足+喿，左上有「口」形），与 2026-12-30 同作者 OCR 一致；喜欢 5898 已核对。",
+      "source_columns": {
+        "排名原样": "10",
+        "发布原样": "12.28",
+        "时空-标签原样": "现代-现实情感",
+        "类型原样": "言情",
+        "书名原样": "《窝囊的我被系统绑定后》",
+        "作者名原样": "暴躁白羊",
+        "喜欢原样": "5898"
+      }
+    }
+  ],
+  "analysis_boundary": "This record is a single cover image OCR of one 新书榜 ranking screenshot, not a platform API export. Glyphs were read visually from an upscaled image and local crops; 3 medium-confidence glyphs (行1 鸠, 行2 肆, 行8 狸) are disclosed in ocr_notes and no uncertain glyph was presented as certain. Only ranking metadata is stored; no work text, excerpt, or plot is included. The printed 时空-标签 column merges era and tag into one token with a hyphen and is not split; the 类型 column is preserved verbatim in source_columns. This cover has 7 printed columns ending in 喜欢 and has NO 弹评 column, NO 评论数量 column and NO 评论现状 column; danping and comment_status are empty by genuine absence."
+}
