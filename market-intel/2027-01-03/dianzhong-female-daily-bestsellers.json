@@ -1,0 +1,85 @@
+{
+  "schema_version": "ranking-snapshot/v1",
+  "observed_date": "2027-01-03",
+  "ranking_date": null,
+  "source": {
+    "name": "点众阅读官网·女生小说畅销日榜",
+    "url": "https://www.ishugui.com/ranking/2-2-1",
+    "authority": "official_platform",
+    "platform_covered": "点众阅读",
+    "ranking": "女生小说·畅销榜·日榜",
+    "metric_note": "官网页面未标注榜单生成日期；仅存公开排名元数据，不抓取作品正文。"
+  },
+  "works": [
+    {
+      "rank": 1,
+      "title": "旧风未散的夏天",
+      "category": "精品短篇",
+      "heat_display": "187万热度",
+      "work_url": "https://www.ishugui.com/book/11010449995"
+    },
+    {
+      "rank": 2,
+      "title": "丈夫失忆后逼我用命救白月光，恢复记忆后怎么又后悔",
+      "category": "精品短篇",
+      "heat_display": "163万热度",
+      "work_url": "https://www.ishugui.com/book/11010612044"
+    },
+    {
+      "rank": 3,
+      "title": "太平洋前不回头，维也纳下别情爱",
+      "category": "精品短篇",
+      "heat_display": "133万热度",
+      "work_url": "https://www.ishugui.com/book/11010610563"
+    },
+    {
+      "rank": 4,
+      "title": "小葡萄没等到春天，我们也没能走到第八年",
+      "category": "精品短篇",
+      "heat_display": "131万热度",
+      "work_url": "https://www.ishugui.com/book/11010560732"
+    },
+    {
+      "rank": 5,
+      "title": "逼我净身出户，离婚后他在我尸骨前红了眼",
+      "category": "精品短篇",
+      "heat_display": "122万热度",
+      "work_url": "https://www.ishugui.com/book/11010608526"
+    },
+    {
+      "rank": 6,
+      "title": "爱意盲赌，满盘皆输",
+      "category": "精品短篇",
+      "heat_display": "120万热度",
+      "work_url": "https://www.ishugui.com/book/11010612550"
+    },
+    {
+      "rank": 7,
+      "title": "狐族二十九，我不再求讨封",
+      "category": "精品短篇",
+      "heat_display": "119万热度",
+      "work_url": "https://www.ishugui.com/book/11010569852"
+    },
+    {
+      "rank": 8,
+      "title": "恨从故人坟前起，爱在生死尽头明",
+      "category": "精品短篇",
+      "heat_display": "117万热度",
+      "work_url": "https://www.ishugui.com/book/11010610862"
+    },
+    {
+      "rank": 9,
+      "title": "第七次被爹娘夺走姻缘后，我换了对父母",
+      "category": "精品短篇",
+      "heat_display": "116万热度",
+      "work_url": "https://www.ishugui.com/book/11010607400"
+    },
+    {
+      "rank": 10,
+      "title": "孔雀小姐低了头，他却输了余生",
+      "category": "精品短篇",
+      "heat_display": "116万热度",
+      "work_url": "https://www.ishugui.com/book/11010608525"
+    }
+  ]
+}
